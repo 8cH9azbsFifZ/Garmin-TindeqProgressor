@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/gerolf/Downloads/files/TindeqProgressor/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" id="1" lineNum="4" parent="globals/TindeqProgressorApp" pc="268435457" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="2" lineNum="397" parent="globals/TindeqBleDelegate" pc="268435476" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435495" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="4" lineNum="8" parent="globals/TindeqProgressorView" pc="268435519" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="5" lineNum="4" parent="globals/TindeqProgressorDelegate" pc="268435538" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" id="7" lineNum="16" parent="globals/TindeqProgressorApp" pc="268435557" symbol="getInitialView"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" id="7" lineNum="17" parent="globals/TindeqProgressorApp" pc="268435561" symbol="getInitialView"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" id="7" lineNum="18" parent="globals/TindeqProgressorApp" pc="268435585" symbol="getInitialView"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" id="7" lineNum="19" parent="globals/TindeqProgressorApp" pc="268435611" symbol="getInitialView"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" id="8" lineNum="6" parent="globals/TindeqProgressorApp" pc="268435638" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" id="8" lineNum="7" parent="globals/TindeqProgressorApp" pc="268435640" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="10" lineNum="518" parent="globals/TindeqBleDelegate" pc="268435659" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="10" lineNum="519" parent="globals/TindeqBleDelegate" pc="268435661" symbol="onCharacteristicChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="11" lineNum="522" parent="globals/TindeqBleDelegate" pc="268435684" symbol="onCharacteristicRead"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="11" lineNum="523" parent="globals/TindeqBleDelegate" pc="268435686" symbol="onCharacteristicRead"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="11" lineNum="524" parent="globals/TindeqBleDelegate" pc="268435697" symbol="onCharacteristicRead"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="11" lineNum="526" parent="globals/TindeqBleDelegate" pc="268435720" symbol="onCharacteristicRead"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="12" lineNum="538" parent="globals/TindeqBleDelegate" pc="268435745" symbol="onDescriptorWrite"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="12" lineNum="539" parent="globals/TindeqBleDelegate" pc="268435747" symbol="onDescriptorWrite"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="12" lineNum="540" parent="globals/TindeqBleDelegate" pc="268435758" symbol="onDescriptorWrite"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="12" lineNum="542" parent="globals/TindeqBleDelegate" pc="268435780" symbol="onDescriptorWrite"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="13" lineNum="530" parent="globals/TindeqBleDelegate" pc="268435805" symbol="onCharacteristicWrite"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="13" lineNum="531" parent="globals/TindeqBleDelegate" pc="268435807" symbol="onCharacteristicWrite"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="13" lineNum="532" parent="globals/TindeqBleDelegate" pc="268435818" symbol="onCharacteristicWrite"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="13" lineNum="534" parent="globals/TindeqBleDelegate" pc="268435840" symbol="onCharacteristicWrite"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="490" parent="globals/TindeqBleDelegate" pc="268435865" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="491" parent="globals/TindeqBleDelegate" pc="268435867" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="493" parent="globals/TindeqBleDelegate" pc="268435891" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="494" parent="globals/TindeqBleDelegate" pc="268435902" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="495" parent="globals/TindeqBleDelegate" pc="268435923" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="496" parent="globals/TindeqBleDelegate" pc="268435936" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="497" parent="globals/TindeqBleDelegate" pc="268435957" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="498" parent="globals/TindeqBleDelegate" pc="268435968" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="14" lineNum="499" parent="globals/TindeqBleDelegate" pc="268435989" symbol="onConnectedStateChanged"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="546" parent="globals/TindeqBleDelegate" pc="268436008" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="547" parent="globals/TindeqBleDelegate" pc="268436010" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="548" parent="globals/TindeqBleDelegate" pc="268436021" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="549" parent="globals/TindeqBleDelegate" pc="268436042" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="550" parent="globals/TindeqBleDelegate" pc="268436061" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="551" parent="globals/TindeqBleDelegate" pc="268436080" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="552" parent="globals/TindeqBleDelegate" pc="268436091" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="555" parent="globals/TindeqBleDelegate" pc="268436112" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="556" parent="globals/TindeqBleDelegate" pc="268436123" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="557" parent="globals/TindeqBleDelegate" pc="268436147" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="15" lineNum="558" parent="globals/TindeqBleDelegate" pc="268436166" symbol="onScanStateChange"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="16" lineNum="401" parent="globals/TindeqBleDelegate" pc="268436183" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="16" lineNum="402" parent="globals/TindeqBleDelegate" pc="268436185" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="16" lineNum="403" parent="globals/TindeqBleDelegate" pc="268436203" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="16" lineNum="404" parent="globals/TindeqBleDelegate" pc="268436213" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="17" lineNum="503" parent="globals/TindeqBleDelegate" pc="268436227" symbol="onProfileRegister"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="17" lineNum="504" parent="globals/TindeqBleDelegate" pc="268436229" symbol="onProfileRegister"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="17" lineNum="506" parent="globals/TindeqBleDelegate" pc="268436253" symbol="onProfileRegister"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="17" lineNum="507" parent="globals/TindeqBleDelegate" pc="268436264" symbol="onProfileRegister"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="17" lineNum="512" parent="globals/TindeqBleDelegate" pc="268436286" symbol="onProfileRegister"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="17" lineNum="513" parent="globals/TindeqBleDelegate" pc="268436310" symbol="onProfileRegister"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="17" lineNum="514" parent="globals/TindeqBleDelegate" pc="268436329" symbol="onProfileRegister"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="407" parent="globals/TindeqBleDelegate" pc="268436346" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="408" parent="globals/TindeqBleDelegate" pc="268436350" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="410" parent="globals/TindeqBleDelegate" pc="268436371" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="411" parent="globals/TindeqBleDelegate" pc="268436377" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="412" parent="globals/TindeqBleDelegate" pc="268436398" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="415" parent="globals/TindeqBleDelegate" pc="268436399" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="416" parent="globals/TindeqBleDelegate" pc="268436412" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="418" parent="globals/TindeqBleDelegate" pc="268436419" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="419" parent="globals/TindeqBleDelegate" pc="268436426" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="420" parent="globals/TindeqBleDelegate" pc="268436444" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="421" parent="globals/TindeqBleDelegate" pc="268436457" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="423" parent="globals/TindeqBleDelegate" pc="268436467" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="426" parent="globals/TindeqBleDelegate" pc="268436515" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="427" parent="globals/TindeqBleDelegate" pc="268436537" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="430" parent="globals/TindeqBleDelegate" pc="268436553" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="432" parent="globals/TindeqBleDelegate" pc="268436560" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="434" parent="globals/TindeqBleDelegate" pc="268436573" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="437" parent="globals/TindeqBleDelegate" pc="268436597" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="438" parent="globals/TindeqBleDelegate" pc="268436617" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="440" parent="globals/TindeqBleDelegate" pc="268436637" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="441" parent="globals/TindeqBleDelegate" pc="268436661" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="443" parent="globals/TindeqBleDelegate" pc="268436685" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="444" parent="globals/TindeqBleDelegate" pc="268436695" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="447" parent="globals/TindeqBleDelegate" pc="268436725" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="449" parent="globals/TindeqBleDelegate" pc="268436746" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="450" parent="globals/TindeqBleDelegate" pc="268436765" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="453" parent="globals/TindeqBleDelegate" pc="268436781" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="455" parent="globals/TindeqBleDelegate" pc="268436811" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="457" parent="globals/TindeqBleDelegate" pc="268436830" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="458" parent="globals/TindeqBleDelegate" pc="268436837" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="461" parent="globals/TindeqBleDelegate" pc="268436864" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="462" parent="globals/TindeqBleDelegate" pc="268436885" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="463" parent="globals/TindeqBleDelegate" pc="268436904" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="465" parent="globals/TindeqBleDelegate" pc="268436921" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="466" parent="globals/TindeqBleDelegate" pc="268436925" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="467" parent="globals/TindeqBleDelegate" pc="268436958" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="468" parent="globals/TindeqBleDelegate" pc="268436989" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="475" parent="globals/TindeqBleDelegate" pc="268437008" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="479" parent="globals/TindeqBleDelegate" pc="268437024" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="481" parent="globals/TindeqBleDelegate" pc="268437054" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="482" parent="globals/TindeqBleDelegate" pc="268437073" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="483" parent="globals/TindeqBleDelegate" pc="268437090" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="484" parent="globals/TindeqBleDelegate" pc="268437111" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="485" parent="globals/TindeqBleDelegate" pc="268437132" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="18" lineNum="486" parent="globals/TindeqBleDelegate" pc="268437151" symbol="onScanResults"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="289" parent="globals/TindeqProgressorView" pc="268437168" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="290" parent="globals/TindeqProgressorView" pc="268437172" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="291" parent="globals/TindeqProgressorView" pc="268437192" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="294" parent="globals/TindeqProgressorView" pc="268437193" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="295" parent="globals/TindeqProgressorView" pc="268437203" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="297" parent="globals/TindeqProgressorView" pc="268437213" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="299" parent="globals/TindeqProgressorView" pc="268437235" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="300" parent="globals/TindeqProgressorView" pc="268437258" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="303" parent="globals/TindeqProgressorView" pc="268437279" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="304" parent="globals/TindeqProgressorView" pc="268437299" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="307" parent="globals/TindeqProgressorView" pc="268437315" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="308" parent="globals/TindeqProgressorView" pc="268437332" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="309" parent="globals/TindeqProgressorView" pc="268437354" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="310" parent="globals/TindeqProgressorView" pc="268437377" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="19" lineNum="311" parent="globals/TindeqProgressorView" pc="268437398" symbol="onDataReceived"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="20" lineNum="355" parent="globals/TindeqProgressorView" pc="268437415" symbol="recordForceData"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="20" lineNum="357" parent="globals/TindeqProgressorView" pc="268437417" symbol="recordForceData"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="212" parent="globals/TindeqProgressorView" pc="268437455" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="213" parent="globals/TindeqProgressorView" pc="268437459" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="215" parent="globals/TindeqProgressorView" pc="268437480" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="216" parent="globals/TindeqProgressorView" pc="268437486" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="217" parent="globals/TindeqProgressorView" pc="268437507" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="218" parent="globals/TindeqProgressorView" pc="268437520" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="219" parent="globals/TindeqProgressorView" pc="268437536" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="223" parent="globals/TindeqProgressorView" pc="268437537" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="224" parent="globals/TindeqProgressorView" pc="268437559" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="226" parent="globals/TindeqProgressorView" pc="268437574" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="227" parent="globals/TindeqProgressorView" pc="268437580" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="228" parent="globals/TindeqProgressorView" pc="268437601" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="229" parent="globals/TindeqProgressorView" pc="268437614" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="230" parent="globals/TindeqProgressorView" pc="268437630" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="233" parent="globals/TindeqProgressorView" pc="268437631" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="236" parent="globals/TindeqProgressorView" pc="268437652" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="238" parent="globals/TindeqProgressorView" pc="268437665" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="239" parent="globals/TindeqProgressorView" pc="268437691" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="240" parent="globals/TindeqProgressorView" pc="268437712" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="241" parent="globals/TindeqProgressorView" pc="268437725" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="242" parent="globals/TindeqProgressorView" pc="268437741" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="245" parent="globals/TindeqProgressorView" pc="268437742" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="247" parent="globals/TindeqProgressorView" pc="268437781" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="248" parent="globals/TindeqProgressorView" pc="268437805" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="249" parent="globals/TindeqProgressorView" pc="268437812" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="251" parent="globals/TindeqProgressorView" pc="268437843" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="253" parent="globals/TindeqProgressorView" pc="268437876" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="254" parent="globals/TindeqProgressorView" pc="268437904" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="255" parent="globals/TindeqProgressorView" pc="268437914" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="258" parent="globals/TindeqProgressorView" pc="268437935" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="259" parent="globals/TindeqProgressorView" pc="268437963" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="260" parent="globals/TindeqProgressorView" pc="268437970" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="261" parent="globals/TindeqProgressorView" pc="268437991" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="263" parent="globals/TindeqProgressorView" pc="268438038" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="264" parent="globals/TindeqProgressorView" pc="268438066" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="265" parent="globals/TindeqProgressorView" pc="268438076" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="270" parent="globals/TindeqProgressorView" pc="268438110" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="271" parent="globals/TindeqProgressorView" pc="268438134" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="272" parent="globals/TindeqProgressorView" pc="268438155" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="273" parent="globals/TindeqProgressorView" pc="268438203" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="277" parent="globals/TindeqProgressorView" pc="268438251" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="278" parent="globals/TindeqProgressorView" pc="268438264" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="279" parent="globals/TindeqProgressorView" pc="268438285" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="280" parent="globals/TindeqProgressorView" pc="268438302" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="281" parent="globals/TindeqProgressorView" pc="268438319" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="283" parent="globals/TindeqProgressorView" pc="268438335" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="21" lineNum="286" parent="globals/TindeqProgressorView" pc="268438348" symbol="onProfileRegistered"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="337" parent="globals/TindeqProgressorView" pc="268438365" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="338" parent="globals/TindeqProgressorView" pc="268438367" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="339" parent="globals/TindeqProgressorView" pc="268438391" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="340" parent="globals/TindeqProgressorView" pc="268438401" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="343" parent="globals/TindeqProgressorView" pc="268438418" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="344" parent="globals/TindeqProgressorView" pc="268438442" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="345" parent="globals/TindeqProgressorView" pc="268438460" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="346" parent="globals/TindeqProgressorView" pc="268438478" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="347" parent="globals/TindeqProgressorView" pc="268438487" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="348" parent="globals/TindeqProgressorView" pc="268438497" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="22" lineNum="351" parent="globals/TindeqProgressorView" pc="268438518" symbol="stopMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="23" lineNum="72" parent="globals/TindeqProgressorView" pc="268438535" symbol="startScanning"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="23" lineNum="74" parent="globals/TindeqProgressorView" pc="268438539" symbol="startScanning"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="23" lineNum="75" parent="globals/TindeqProgressorView" pc="268438560" symbol="startScanning"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="23" lineNum="76" parent="globals/TindeqProgressorView" pc="268438581" symbol="startScanning"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="23" lineNum="77" parent="globals/TindeqProgressorView" pc="268438594" symbol="startScanning"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="23" lineNum="78" parent="globals/TindeqProgressorView" pc="268438611" symbol="startScanning"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="23" lineNum="79" parent="globals/TindeqProgressorView" pc="268438615" symbol="startScanning"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="23" lineNum="80" parent="globals/TindeqProgressorView" pc="268438648" symbol="startScanning"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="24" lineNum="370" parent="globals/TindeqProgressorView" pc="268438665" symbol="bytesToFloat"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="24" lineNum="373" parent="globals/TindeqProgressorView" pc="268438669" symbol="bytesToFloat"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="24" lineNum="376" parent="globals/TindeqProgressorView" pc="268438724" symbol="bytesToFloat"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="24" lineNum="377" parent="globals/TindeqProgressorView" pc="268438756" symbol="bytesToFloat"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="24" lineNum="378" parent="globals/TindeqProgressorView" pc="268438778" symbol="bytesToFloat"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="24" lineNum="380" parent="globals/TindeqProgressorView" pc="268438794" symbol="bytesToFloat"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="24" lineNum="382" parent="globals/TindeqProgressorView" pc="268438830" symbol="bytesToFloat"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="25" lineNum="385" parent="globals/TindeqProgressorView" pc="268438833" symbol="onDeviceDisconnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="25" lineNum="386" parent="globals/TindeqProgressorView" pc="268438835" symbol="onDeviceDisconnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="25" lineNum="387" parent="globals/TindeqProgressorView" pc="268438845" symbol="onDeviceDisconnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="25" lineNum="388" parent="globals/TindeqProgressorView" pc="268438855" symbol="onDeviceDisconnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="25" lineNum="389" parent="globals/TindeqProgressorView" pc="268438868" symbol="onDeviceDisconnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="25" lineNum="390" parent="globals/TindeqProgressorView" pc="268438877" symbol="onDeviceDisconnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="25" lineNum="391" parent="globals/TindeqProgressorView" pc="268438886" symbol="onDeviceDisconnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="25" lineNum="392" parent="globals/TindeqProgressorView" pc="268438895" symbol="onDeviceDisconnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="169" parent="globals/TindeqProgressorView" pc="268438912" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="170" parent="globals/TindeqProgressorView" pc="268438916" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="171" parent="globals/TindeqProgressorView" pc="268438926" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="172" parent="globals/TindeqProgressorView" pc="268438936" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="174" parent="globals/TindeqProgressorView" pc="268438949" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="177" parent="globals/TindeqProgressorView" pc="268438970" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="178" parent="globals/TindeqProgressorView" pc="268438992" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="179" parent="globals/TindeqProgressorView" pc="268439014" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="182" parent="globals/TindeqProgressorView" pc="268439036" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="195" parent="globals/TindeqProgressorView" pc="268439153" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="196" parent="globals/TindeqProgressorView" pc="268439174" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="200" parent="globals/TindeqProgressorView" pc="268439192" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="201" parent="globals/TindeqProgressorView" pc="268439213" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="203" parent="globals/TindeqProgressorView" pc="268439230" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="204" parent="globals/TindeqProgressorView" pc="268439234" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="205" parent="globals/TindeqProgressorView" pc="268439267" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="206" parent="globals/TindeqProgressorView" pc="268439280" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="26" lineNum="209" parent="globals/TindeqProgressorView" pc="268439301" symbol="onDeviceConnected"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="315" parent="globals/TindeqProgressorView" pc="268439318" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="316" parent="globals/TindeqProgressorView" pc="268439320" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="317" parent="globals/TindeqProgressorView" pc="268439344" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="318" parent="globals/TindeqProgressorView" pc="268439354" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="319" parent="globals/TindeqProgressorView" pc="268439367" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="322" parent="globals/TindeqProgressorView" pc="268439384" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="323" parent="globals/TindeqProgressorView" pc="268439411" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="328" parent="globals/TindeqProgressorView" pc="268439479" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="329" parent="globals/TindeqProgressorView" pc="268439497" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="330" parent="globals/TindeqProgressorView" pc="268439507" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="27" lineNum="333" parent="globals/TindeqProgressorView" pc="268439528" symbol="startMeasurement"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="28" lineNum="363" parent="globals/TindeqProgressorView" pc="268439545" symbol="sendCommand"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="28" lineNum="364" parent="globals/TindeqProgressorView" pc="268439549" symbol="sendCommand"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="28" lineNum="365" parent="globals/TindeqProgressorView" pc="268439562" symbol="sendCommand"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="28" lineNum="366" parent="globals/TindeqProgressorView" pc="268439580" symbol="sendCommand"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="55" parent="globals/TindeqProgressorView" pc="268439620" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="56" parent="globals/TindeqProgressorView" pc="268439622" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="58" parent="globals/TindeqProgressorView" pc="268439640" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="59" parent="globals/TindeqProgressorView" pc="268439653" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="60" parent="globals/TindeqProgressorView" pc="268439666" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="61" parent="globals/TindeqProgressorView" pc="268439676" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="62" parent="globals/TindeqProgressorView" pc="268439686" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="63" parent="globals/TindeqProgressorView" pc="268439699" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="64" parent="globals/TindeqProgressorView" pc="268439712" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="65" parent="globals/TindeqProgressorView" pc="268439722" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="66" parent="globals/TindeqProgressorView" pc="268439735" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="31" lineNum="67" parent="globals/TindeqProgressorView" pc="268439744" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="92" parent="globals/TindeqProgressorView" pc="268439755" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="93" parent="globals/TindeqProgressorView" pc="268439759" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="94" parent="globals/TindeqProgressorView" pc="268439781" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="96" parent="globals/TindeqProgressorView" pc="268439793" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="97" parent="globals/TindeqProgressorView" pc="268439806" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="98" parent="globals/TindeqProgressorView" pc="268439819" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="99" parent="globals/TindeqProgressorView" pc="268439829" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="101" parent="globals/TindeqProgressorView" pc="268439839" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="104" parent="globals/TindeqProgressorView" pc="268439858" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="105" parent="globals/TindeqProgressorView" pc="268439887" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="107" parent="globals/TindeqProgressorView" pc="268439900" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="108" parent="globals/TindeqProgressorView" pc="268439932" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="109" parent="globals/TindeqProgressorView" pc="268439956" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="110" parent="globals/TindeqProgressorView" pc="268439966" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="111" parent="globals/TindeqProgressorView" pc="268439979" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="112" parent="globals/TindeqProgressorView" pc="268440003" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="113" parent="globals/TindeqProgressorView" pc="268440007" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="114" parent="globals/TindeqProgressorView" pc="268440020" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="119" parent="globals/TindeqProgressorView" pc="268440035" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="121" parent="globals/TindeqProgressorView" pc="268440075" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="122" parent="globals/TindeqProgressorView" pc="268440096" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="123" parent="globals/TindeqProgressorView" pc="268440117" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="124" parent="globals/TindeqProgressorView" pc="268440130" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="125" parent="globals/TindeqProgressorView" pc="268440154" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="126" parent="globals/TindeqProgressorView" pc="268440158" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="127" parent="globals/TindeqProgressorView" pc="268440171" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="132" parent="globals/TindeqProgressorView" pc="268440209" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="133" parent="globals/TindeqProgressorView" pc="268440231" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="134" parent="globals/TindeqProgressorView" pc="268440265" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="137" parent="globals/TindeqProgressorView" pc="268440299" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="138" parent="globals/TindeqProgressorView" pc="268440340" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="140" parent="globals/TindeqProgressorView" pc="268440377" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="142" parent="globals/TindeqProgressorView" pc="268440388" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="143" parent="globals/TindeqProgressorView" pc="268440410" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="144" parent="globals/TindeqProgressorView" pc="268440434" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="145" parent="globals/TindeqProgressorView" pc="268440468" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="148" parent="globals/TindeqProgressorView" pc="268440505" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="149" parent="globals/TindeqProgressorView" pc="268440527" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="152" parent="globals/TindeqProgressorView" pc="268440593" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="153" parent="globals/TindeqProgressorView" pc="268440610" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="157" parent="globals/TindeqProgressorView" pc="268440676" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="158" parent="globals/TindeqProgressorView" pc="268440702" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="159" parent="globals/TindeqProgressorView" pc="268440743" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="162" parent="globals/TindeqProgressorView" pc="268440778" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="163" parent="globals/TindeqProgressorView" pc="268440800" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorView.mc" id="32" lineNum="164" parent="globals/TindeqProgressorView" pc="268440837" symbol="onUpdate"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="33" lineNum="29" parent="globals/TindeqProgressorDelegate" pc="268440875" symbol="onBack"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="33" lineNum="31" parent="globals/TindeqProgressorDelegate" pc="268440877" symbol="onBack"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="33" lineNum="32" parent="globals/TindeqProgressorDelegate" pc="268440894" symbol="onBack"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="33" lineNum="34" parent="globals/TindeqProgressorDelegate" pc="268440912" symbol="onBack"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="34" lineNum="7" parent="globals/TindeqProgressorDelegate" pc="268440915" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="34" lineNum="8" parent="globals/TindeqProgressorDelegate" pc="268440917" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="34" lineNum="9" parent="globals/TindeqProgressorDelegate" pc="268440935" symbol="initialize"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="12" parent="globals/TindeqProgressorDelegate" pc="268440946" symbol="onSelect"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="14" parent="globals/TindeqProgressorDelegate" pc="268440948" symbol="onSelect"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="15" parent="globals/TindeqProgressorDelegate" pc="268440965" symbol="onSelect"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="16" parent="globals/TindeqProgressorDelegate" pc="268440982" symbol="onSelect"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="18" parent="globals/TindeqProgressorDelegate" pc="268441003" symbol="onSelect"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="22" parent="globals/TindeqProgressorDelegate" pc="268441024" symbol="onSelect"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="23" parent="globals/TindeqProgressorDelegate" pc="268441043" symbol="onSelect"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="24" parent="globals/TindeqProgressorDelegate" pc="268441059" symbol="onSelect"/>
+        <entry filename="/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorDelegate.mc" id="35" lineNum="26" parent="globals/TindeqProgressorDelegate" pc="268441077" symbol="onSelect"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8" object="true" symbol="TindeqProgressorView"/>
+        <entry field="true" id="25" symbol="mUpdateCounter"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="8388890" symbol="sport"/>
+        <entry id="29" method="true" symbol="onProfileRegistered"/>
+        <entry field="true" id="9" symbol="mScanAttempts"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="8391256" method="true" symbol="onScanResults"/>
+        <entry field="true" id="10" symbol="mView"/>
+        <entry field="true" id="36" symbol="AppName"/>
+        <entry id="8391255" method="true" symbol="onScanStateChange"/>
+        <entry id="8391262" method="true" symbol="onDescriptorWrite"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry field="true" id="14" symbol="mBleInitialized"/>
+        <entry field="true" id="19" symbol="mDevice"/>
+        <entry field="true" id="23" symbol="mPeakForce"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="8389081" method="true" symbol="onBack"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8391340" symbol="descriptors"/>
+        <entry id="8391259" method="true" symbol="onCharacteristicRead"/>
+        <entry field="true" id="18" symbol="mDataCharacteristic"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="24" symbol="mSession"/>
+        <entry id="8391263" method="true" symbol="onCharacteristicChanged"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="26" method="true" symbol="onDataReceived"/>
+        <entry id="8391258" method="true" symbol="onConnectedStateChanged"/>
+        <entry field="true" id="15" symbol="mConnectionStatus"/>
+        <entry id="7" object="true" symbol="TindeqProgressorDelegate"/>
+        <entry field="true" id="17" symbol="mCurrentForce"/>
+        <entry field="true" id="20" symbol="mIsConnected"/>
+        <entry id="8388877" method="true" symbol="createSession"/>
+        <entry id="8391335" symbol="writeType"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry field="true" id="16" symbol="mCtrlCharacteristic"/>
+        <entry id="11" method="true" symbol="bytesToFloat"/>
+        <entry id="30" method="true" symbol="recordForceData"/>
+        <entry field="true" id="22" symbol="mIsRecording"/>
+        <entry id="8391257" method="true" symbol="onProfileRegister"/>
+        <entry id="34" method="true" symbol="stopMeasurement"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="32" method="true" symbol="startMeasurement"/>
+        <entry id="33" method="true" symbol="startScanning"/>
+        <entry id="27" method="true" symbol="onDeviceConnected"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="35" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8391334" symbol="uuid"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="8388891" symbol="subSport"/>
+        <entry field="true" id="8388892" symbol="name"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="31" method="true" symbol="sendCommand"/>
+        <entry id="8391341" symbol="characteristics"/>
+        <entry field="true" id="12" symbol="mBatteryVoltage"/>
+        <entry field="true" id="21" symbol="mIsMeasuring"/>
+        <entry id="8391260" method="true" symbol="onCharacteristicWrite"/>
+        <entry id="5" object="true" symbol="TindeqBleDelegate"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry id="6" object="true" symbol="TindeqProgressorApp"/>
+        <entry id="28" method="true" symbol="onDeviceDisconnected"/>
+        <entry field="true" id="13" symbol="mBleDelegate"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435683" name="characteristic" stackId="1" startPc="268435659"/>
+        <entry arg="true" endPc="268435683" name="value" stackId="2" startPc="268435659"/>
+        <entry arg="true" endPc="268435744" name="characteristic" stackId="1" startPc="268435684"/>
+        <entry arg="true" endPc="268435744" name="status" stackId="2" startPc="268435684"/>
+        <entry arg="true" endPc="268435744" name="value" stackId="3" startPc="268435684"/>
+        <entry arg="true" endPc="268435804" name="descriptor" stackId="1" startPc="268435745"/>
+        <entry arg="true" endPc="268435804" name="status" stackId="2" startPc="268435745"/>
+        <entry arg="true" endPc="268435864" name="characteristic" stackId="1" startPc="268435805"/>
+        <entry arg="true" endPc="268435864" name="status" stackId="2" startPc="268435805"/>
+        <entry arg="true" endPc="268436007" name="device" stackId="1" startPc="268435865"/>
+        <entry arg="true" endPc="268436007" name="state" stackId="2" startPc="268435865"/>
+        <entry arg="true" endPc="268436182" name="scanState" stackId="1" startPc="268436008"/>
+        <entry arg="true" endPc="268436182" name="status" stackId="2" startPc="268436008"/>
+        <entry arg="true" endPc="268436226" name="view" stackId="1" startPc="268436183"/>
+        <entry arg="true" endPc="268436345" name="uuid" stackId="1" startPc="268436227"/>
+        <entry arg="true" endPc="268436345" name="status" stackId="2" startPc="268436227"/>
+        <entry arg="true" endPc="268437167" name="scanResults" stackId="1" startPc="268436346"/>
+        <entry endPc="268437166" name="result" stackId="2" startPc="268436350"/>
+        <entry endPc="268437166" name="deviceCount" stackId="3" startPc="268436350"/>
+        <entry endPc="268436919" name="device" stackId="8" startPc="268436781"/>
+        <entry endPc="268437006" name="e" stackId="9" startPc="268436921"/>
+        <entry arg="true" endPc="268437414" name="characteristic" stackId="1" startPc="268437168"/>
+        <entry arg="true" endPc="268437414" name="value" stackId="2" startPc="268437168"/>
+        <entry endPc="268437413" name="tag" stackId="3" startPc="268437172"/>
+        <entry endPc="268437413" name="length" stackId="4" startPc="268437172"/>
+        <entry endPc="268437330" name="weightBytes" stackId="5" startPc="268437235"/>
+        <entry endPc="268437413" name="voltageBytes" stackId="6" startPc="268437354"/>
+        <entry arg="true" endPc="268438364" name="device" stackId="1" startPc="268437455"/>
+        <entry endPc="268438363" name="serviceUuid" stackId="2" startPc="268437459"/>
+        <entry endPc="268438363" name="service" stackId="3" startPc="268437459"/>
+        <entry endPc="268438363" name="characteristics" stackId="4" startPc="268437459"/>
+        <entry endPc="268438109" name="i" stackId="5" startPc="268437805"/>
+        <entry endPc="268438096" name="char" stackId="6" startPc="268437805"/>
+        <entry endPc="268438096" name="uuid" stackId="7" startPc="268437805"/>
+        <entry endPc="268438034" name="cccd" stackId="8" startPc="268437904"/>
+        <entry endPc="268438662" name="e" stackId="1" startPc="268438611"/>
+        <entry arg="true" endPc="268438832" name="bytes" stackId="1" startPc="268438665"/>
+        <entry arg="true" endPc="268439317" name="device" stackId="1" startPc="268438912"/>
+        <entry endPc="268439316" name="serviceUuid" stackId="2" startPc="268438916"/>
+        <entry endPc="268439316" name="dataCharUuid" stackId="3" startPc="268438916"/>
+        <entry endPc="268439316" name="ctrlCharUuid" stackId="4" startPc="268438916"/>
+        <entry endPc="268439226" name="profile" stackId="5" startPc="268439036"/>
+        <entry endPc="268439299" name="e" stackId="6" startPc="268439230"/>
+        <entry arg="true" endPc="268439619" name="cmd" stackId="1" startPc="268439545"/>
+        <entry endPc="268439618" name="data" stackId="2" startPc="268439562"/>
+        <entry arg="true" endPc="268440874" name="dc" stackId="1" startPc="268439755"/>
+        <entry endPc="268440873" name="width" stackId="2" startPc="268439759"/>
+        <entry endPc="268440873" name="height" stackId="3" startPc="268439759"/>
+        <entry endPc="268440873" name="centerX" stackId="4" startPc="268439759"/>
+        <entry endPc="268440873" name="centerY" stackId="5" startPc="268439759"/>
+        <entry endPc="268440033" name="e" stackId="6" startPc="268440003"/>
+        <entry endPc="268440207" name="e" stackId="7" startPc="268440154"/>
+        <entry endPc="268440776" name="forceText" stackId="8" startPc="268440388"/>
+        <entry endPc="268440776" name="statusText" stackId="9" startPc="268440388"/>
+        <entry arg="true" endPc="268440945" name="view" stackId="1" startPc="268440915"/>
+    </localVars>
+    <deviceInfo deviceVersion="8fc30743a4191ec19bcafa28e3ffcc2b5a958a17" partNumber="006-B3289-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="55" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/TindeqProgressorApp" offset="134" parentId="globals" symbolId="TindeqProgressorApp" type="class"/>
+        <dataEntry label="globals/TindeqBleDelegate" offset="205" parentId="globals" symbolId="TindeqBleDelegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="332" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/TindeqProgressorView" offset="379" parentId="globals" symbolId="TindeqProgressorView" type="class"/>
+        <dataEntry label="globals/TindeqProgressorDelegate" offset="642" parentId="globals" symbolId="TindeqProgressorDelegate" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="713" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="752" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435475" name="&lt;init&gt;" parent="TindeqProgressorApp" startPc="268435457">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435494" name="&lt;init&gt;" parent="TindeqBleDelegate" startPc="268435476">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435518" name="&lt;init&gt;" parent="Rez" startPc="268435495">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435537" name="&lt;init&gt;" parent="TindeqProgressorView" startPc="268435519">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435556" name="&lt;init&gt;" parent="TindeqProgressorDelegate" startPc="268435538">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onStart" parent="TindeqProgressorApp">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435637" name="getInitialView" parent="TindeqProgressorApp" startPc="268435557">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435658" name="initialize" parent="TindeqProgressorApp" startPc="268435638">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onStop" parent="TindeqProgressorApp">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435683" name="onCharacteristicChanged" parent="TindeqBleDelegate" startPc="268435659">
+            <param id="characteristic"/>
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435744" name="onCharacteristicRead" parent="TindeqBleDelegate" startPc="268435684">
+            <param id="characteristic"/>
+            <param id="status"/>
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435804" name="onDescriptorWrite" parent="TindeqBleDelegate" startPc="268435745">
+            <param id="descriptor"/>
+            <param id="status"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435864" name="onCharacteristicWrite" parent="TindeqBleDelegate" startPc="268435805">
+            <param id="characteristic"/>
+            <param id="status"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436007" name="onConnectedStateChanged" parent="TindeqBleDelegate" startPc="268435865">
+            <param id="device"/>
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436182" name="onScanStateChange" parent="TindeqBleDelegate" startPc="268436008">
+            <param id="scanState"/>
+            <param id="status"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436226" name="initialize" parent="TindeqBleDelegate" startPc="268436183">
+            <param id="view"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436345" name="onProfileRegister" parent="TindeqBleDelegate" startPc="268436227">
+            <param id="uuid"/>
+            <param id="status"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437167" name="onScanResults" parent="TindeqBleDelegate" startPc="268436346">
+            <param id="scanResults"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437414" name="onDataReceived" parent="TindeqProgressorView" startPc="268437168">
+            <param id="characteristic"/>
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437454" name="recordForceData" parent="TindeqProgressorView" startPc="268437415">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438364" name="onProfileRegistered" parent="TindeqProgressorView" startPc="268437455">
+            <param id="device"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438534" name="stopMeasurement" parent="TindeqProgressorView" startPc="268438365">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438664" name="startScanning" parent="TindeqProgressorView" startPc="268438535">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438832" name="bytesToFloat" parent="TindeqProgressorView" startPc="268438665">
+            <param id="bytes"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438911" name="onDeviceDisconnected" parent="TindeqProgressorView" startPc="268438833">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439317" name="onDeviceConnected" parent="TindeqProgressorView" startPc="268438912">
+            <param id="device"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439544" name="startMeasurement" parent="TindeqProgressorView" startPc="268439318">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439619" name="sendCommand" parent="TindeqProgressorView" startPc="268439545">
+            <param id="cmd"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="TindeqProgressorView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onShow" parent="TindeqProgressorView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439754" name="initialize" parent="TindeqProgressorView" startPc="268439620">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440874" name="onUpdate" parent="TindeqProgressorView" startPc="268439755">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440914" name="onBack" parent="TindeqProgressorDelegate" startPc="268440875">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440945" name="initialize" parent="TindeqProgressorDelegate" startPc="268440915">
+            <param id="view"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441079" name="onSelect" parent="TindeqProgressorDelegate" startPc="268440946">
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

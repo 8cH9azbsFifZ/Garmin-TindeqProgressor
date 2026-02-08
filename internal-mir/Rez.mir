@@ -1,0 +1,1438 @@
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,9,27,39]; @symbol_type<0> = [ResourceId,9,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 12; @symbol_moduledef = [Strings,12,11,18]; ]
+    module Strings {
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 12; ]
+        <init> {
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [AppName,13,27,34]; @symbol_type<0> = [ResourceId,13,38,48]; ]
+        var AppName as ResourceId;
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 16; @symbol_moduledef = [Styles,16,11,17]; ]
+    module Styles {
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 16; ]
+        <init> {
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 17; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,17,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 17; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 18; @position = 18; @symbol_constdef = [exclude,18,18,25]; @symbol_type<0> = [Boolean,18,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 21; @symbol_moduledef = [system_size__menu_header,21,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 21; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 22; @position = 18; @symbol_constdef = [width,22,18,23]; @symbol_type<0> = [Number,22,27,33]; ]
+            const width as Number = 260;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 23; @position = 18; @symbol_constdef = [height,23,18,24]; @symbol_type<0> = [Number,23,28,34]; ]
+            const height as Number = 81;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 26; @symbol_moduledef = [system_loc__hint_button_left_bottom,26,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 26; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 27; @position = 18; @symbol_constdef = [x,27,18,19]; @symbol_type<0> = [Number,27,23,29]; ]
+            const x as Number = 10;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 28; @position = 18; @symbol_constdef = [y,28,18,19]; @symbol_type<0> = [Number,28,23,29]; ]
+            const y as Number = 172;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 31; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,31,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 31; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 32; @position = 18; @symbol_constdef = [exclude,32,18,25]; @symbol_type<0> = [Boolean,32,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 35; @symbol_moduledef = [prompt_loc__body_no_title,35,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 35; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 36; @position = 18; @symbol_constdef = [x,36,18,19]; @symbol_type<0> = [Number,36,23,29]; ]
+            const x as Number = 26;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 37; @position = 18; @symbol_constdef = [y,37,18,19]; @symbol_type<0> = [Number,37,23,29]; ]
+            const y as Number = 26;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 40; @symbol_moduledef = [system_icon_dark__about,40,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 40; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 41; @position = 18; @symbol_constdef = [filename,41,18,26]; @symbol_type<0> = [String,41,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__about.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 42; @position = 18; @symbol_constdef = [compress,42,18,26]; @symbol_type<0> = [String,42,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 43; @position = 18; @symbol_constdef = [dithering,43,18,27]; @symbol_type<0> = [String,43,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 44; @position = 18; @symbol_constdef = [automaticPalette,44,18,34]; @symbol_type<0> = [String,44,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 47; @symbol_moduledef = [system_icon_light__question,47,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 47; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 48; @position = 18; @symbol_constdef = [filename,48,18,26]; @symbol_type<0> = [String,48,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__question.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 49; @position = 18; @symbol_constdef = [dithering,49,18,27]; @symbol_type<0> = [String,49,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 52; @symbol_moduledef = [system_loc__hint_button_left_top,52,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 52; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 53; @position = 18; @symbol_constdef = [exclude,53,18,25]; @symbol_type<0> = [Boolean,53,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 56; @symbol_moduledef = [prompt_font__title,56,15,33]; ]
+        module prompt_font__title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 56; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 57 18 ]
+                symbol [ Graphics %tmp.1 57 34 42 ];
+                %tmp.1 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.2 57 43 62 ];
+                %tmp.2 = getv %tmp.1 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.3 57 63 71 ];
+                %tmp.3 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.4 57 72 92 ];
+                %tmp.4 = getv %tmp.3 :TEXT_JUSTIFY_VCENTER;
+                %tmp.5 = bitor %tmp.2 %tmp.4;
+                putv self :justification %tmp.5;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 58 18 ]
+                symbol [ Graphics %tmp.6 58 25 33 ];
+                %tmp.6 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.7 58 34 44 ];
+                %tmp.7 = getv %tmp.6 :FONT_XTINY;
+                putv self :font %tmp.7;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 57; @position = 18; @symbol_constdef = [justification,57,18,31]; ]
+            const justification;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 58; @position = 18; @symbol_constdef = [font,58,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 61; @symbol_moduledef = [system_icon_dark__discard,61,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 61; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 62; @position = 18; @symbol_constdef = [filename,62,18,26]; @symbol_type<0> = [String,62,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__discard.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 63; @position = 18; @symbol_constdef = [compress,63,18,26]; @symbol_type<0> = [String,63,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 64; @position = 18; @symbol_constdef = [dithering,64,18,27]; @symbol_type<0> = [String,64,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 65; @position = 18; @symbol_constdef = [automaticPalette,65,18,34]; @symbol_type<0> = [String,65,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 68; @symbol_moduledef = [system_size__menu_item,68,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 68; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 69; @position = 18; @symbol_constdef = [width,69,18,23]; @symbol_type<0> = [Number,69,27,33]; ]
+            const width as Number = 260;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 70; @position = 18; @symbol_constdef = [height,70,18,24]; @symbol_type<0> = [Number,70,28,34]; ]
+            const height as Number = 68;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 73; @symbol_moduledef = [system_color_dark__text,73,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 73; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 75 18 ]
+                symbol [ Graphics %tmp.8 75 31 39 ];
+                %tmp.8 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.9 75 40 57 ];
+                %tmp.9 = getv %tmp.8 :COLOR_TRANSPARENT;
+                putv self :background %tmp.9;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 74; @position = 18; @symbol_constdef = [color,74,18,23]; @symbol_type<0> = [Number,74,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 75; @position = 18; @symbol_constdef = [background,75,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 78; @symbol_moduledef = [system_icon_destructive__discard,78,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 78; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 79; @position = 18; @symbol_constdef = [filename,79,18,26]; @symbol_type<0> = [String,79,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__discard.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 80; @position = 18; @symbol_constdef = [dithering,80,18,27]; @symbol_type<0> = [String,80,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 83; @symbol_moduledef = [system_icon_dark__hint_action_menu,83,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 83; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 84; @position = 18; @symbol_constdef = [filename,84,18,26]; @symbol_type<0> = [String,84,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__hint_button_right_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 85; @position = 18; @symbol_constdef = [dithering,85,18,27]; @symbol_type<0> = [String,85,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 88; @symbol_moduledef = [prompt_size__title,88,15,33]; ]
+        module prompt_size__title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 88; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 89; @position = 18; @symbol_constdef = [width,89,18,23]; @symbol_type<0> = [Number,89,27,33]; ]
+            const width as Number = 208;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 90; @position = 18; @symbol_constdef = [height,90,18,24]; @symbol_type<0> = [Number,90,28,34]; ]
+            const height as Number = 39;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 93; @symbol_moduledef = [confirmation_font__body,93,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 93; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 94 18 ]
+                symbol [ Graphics %tmp.10 94 34 42 ];
+                %tmp.10 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.11 94 43 62 ];
+                %tmp.11 = getv %tmp.10 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.12 94 63 71 ];
+                %tmp.12 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.13 94 72 92 ];
+                %tmp.13 = getv %tmp.12 :TEXT_JUSTIFY_VCENTER;
+                %tmp.14 = bitor %tmp.11 %tmp.13;
+                putv self :justification %tmp.14;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 95 18 ]
+                symbol [ Graphics %tmp.15 95 25 33 ];
+                %tmp.15 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.16 95 34 43 ];
+                %tmp.16 = getv %tmp.15 :FONT_TINY;
+                putv self :font %tmp.16;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 94; @position = 18; @symbol_constdef = [justification,94,18,31]; ]
+            const justification;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 95; @position = 18; @symbol_constdef = [font,95,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 98; @symbol_moduledef = [system_color_dark__background,98,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 98; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 99; @position = 18; @symbol_constdef = [color,99,18,23]; @symbol_type<0> = [Number,99,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 100; @position = 18; @symbol_constdef = [background,100,18,28]; @symbol_type<0> = [Number,100,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 103; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,103,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 103; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 104; @position = 18; @symbol_constdef = [filename,104,18,26]; @symbol_type<0> = [String,104,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__hint_button_left_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 105; @position = 18; @symbol_constdef = [dithering,105,18,27]; @symbol_type<0> = [String,105,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 108; @symbol_moduledef = [system_size__launch_icon,108,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 108; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 109; @position = 18; @symbol_constdef = [scaleX,109,18,24]; @symbol_type<0> = [Number,109,28,34]; ]
+            const scaleX as Number = 40;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 110; @position = 18; @symbol_constdef = [scaleY,110,18,24]; @symbol_type<0> = [Number,110,28,34]; ]
+            const scaleY as Number = 40;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 111; @position = 18; @symbol_constdef = [scaleRelativeTo,111,18,33]; @symbol_type<0> = [String,111,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 114; @symbol_moduledef = [confirmation_input__confirm,114,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 114; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 115 18 ]
+                symbol [ WatchUi %tmp.17 115 27 34 ];
+                %tmp.17 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.18 115 35 44 ];
+                %tmp.18 = getv %tmp.17 :KEY_ENTER;
+                putv self :button %tmp.18;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 115; @position = 18; @symbol_constdef = [button,115,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 118; @symbol_moduledef = [prompt_font__body_with_title,118,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 118; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 119 18 ]
+                symbol [ Graphics %tmp.19 119 34 42 ];
+                %tmp.19 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.20 119 43 62 ];
+                %tmp.20 = getv %tmp.19 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.20;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 120 18 ]
+                symbol [ Graphics %tmp.21 120 25 33 ];
+                %tmp.21 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.22 120 34 43 ];
+                %tmp.22 = getv %tmp.21 :FONT_TINY;
+                putv self :font %tmp.22;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 119; @position = 18; @symbol_constdef = [justification,119,18,31]; ]
+            const justification;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 120; @position = 18; @symbol_constdef = [font,120,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 123; @symbol_moduledef = [confirmation_loc__body,123,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 123; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 124; @position = 18; @symbol_constdef = [x,124,18,19]; @symbol_type<0> = [Number,124,23,29]; ]
+            const x as Number = 52;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 125; @position = 18; @symbol_constdef = [y,125,18,19]; @symbol_type<0> = [Number,125,23,29]; ]
+            const y as Number = 52;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 128; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,128,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 128; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 129; @position = 18; @symbol_constdef = [filename,129,18,26]; @symbol_type<0> = [String,129,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__hint_button_left_bottom.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 130; @position = 18; @symbol_constdef = [dithering,130,18,27]; @symbol_type<0> = [String,130,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 133; @symbol_moduledef = [prompt_color_dark__background,133,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 133; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 134; @position = 18; @symbol_constdef = [color,134,18,23]; @symbol_type<0> = [Number,134,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 135; @position = 18; @symbol_constdef = [background,135,18,28]; @symbol_type<0> = [Number,135,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 138; @symbol_moduledef = [system_icon_destructive__hint_action_menu,138,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 138; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 139; @position = 18; @symbol_constdef = [filename,139,18,26]; @symbol_type<0> = [String,139,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 140; @position = 18; @symbol_constdef = [dithering,140,18,27]; @symbol_type<0> = [String,140,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 143; @symbol_moduledef = [system_loc__hint_action_menu,143,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 143; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 144; @position = 18; @symbol_constdef = [x,144,18,19]; @symbol_type<0> = [Number,144,23,29]; ]
+            const x as Number = 225;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 145; @position = 18; @symbol_constdef = [y,145,18,19]; @symbol_type<0> = [Number,145,23,29]; ]
+            const y as Number = 48;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 148; @symbol_moduledef = [confirmation_icon__hint_confirm,148,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 148; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 149; @position = 18; @symbol_constdef = [filename,149,18,26]; @symbol_type<0> = [String,149,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 150; @position = 18; @symbol_constdef = [dithering,150,18,27]; @symbol_type<0> = [String,150,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 153; @symbol_moduledef = [system_loc__hint_button_left_middle,153,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 153; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 154; @position = 18; @symbol_constdef = [x,154,18,19]; @symbol_type<0> = [Number,154,23,29]; ]
+            const x as Number = 3;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 155; @position = 18; @symbol_constdef = [y,155,18,19]; @symbol_type<0> = [Number,155,23,29]; ]
+            const y as Number = 108;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 158; @symbol_moduledef = [prompt_size__body_no_title,158,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 158; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 159; @position = 18; @symbol_constdef = [width,159,18,23]; @symbol_type<0> = [Number,159,27,33]; ]
+            const width as Number = 208;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 160; @position = 18; @symbol_constdef = [height,160,18,24]; @symbol_type<0> = [Number,160,28,34]; ]
+            const height as Number = 208;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 163; @symbol_moduledef = [system_icon_light__hint_button_left_top,163,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 163; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 164; @position = 18; @symbol_constdef = [filename,164,18,26]; @symbol_type<0> = [String,164,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__hint_button_left_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 165; @position = 18; @symbol_constdef = [dithering,165,18,27]; @symbol_type<0> = [String,165,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 168; @symbol_moduledef = [prompt_color_light__background,168,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 168; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 169; @position = 18; @symbol_constdef = [color,169,18,23]; @symbol_type<0> = [Number,169,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 170; @position = 18; @symbol_constdef = [background,170,18,28]; @symbol_type<0> = [Number,170,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 173; @symbol_moduledef = [confirmation_input__delete,173,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 173; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 174 18 ]
+                symbol [ WatchUi %tmp.23 174 27 34 ];
+                %tmp.23 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.24 174 35 44 ];
+                %tmp.24 = getv %tmp.23 :KEY_ENTER;
+                putv self :button %tmp.24;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 174; @position = 18; @symbol_constdef = [button,174,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 177; @symbol_moduledef = [system_icon_dark__hint_button_left_top,177,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 177; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 178; @position = 18; @symbol_constdef = [filename,178,18,26]; @symbol_type<0> = [String,178,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__hint_button_left_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 179; @position = 18; @symbol_constdef = [dithering,179,18,27]; @symbol_type<0> = [String,179,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 182; @symbol_moduledef = [system_input__action_menu,182,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 182; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 183 18 ]
+                symbol [ WatchUi %tmp.25 183 27 34 ];
+                %tmp.25 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.26 183 35 44 ];
+                %tmp.26 = getv %tmp.25 :KEY_ENTER;
+                putv self :button %tmp.26;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 183; @position = 18; @symbol_constdef = [button,183,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 186; @symbol_moduledef = [system_icon_light__save,186,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 186; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 187; @position = 18; @symbol_constdef = [filename,187,18,26]; @symbol_type<0> = [String,187,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__save.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 188; @position = 18; @symbol_constdef = [dithering,188,18,27]; @symbol_type<0> = [String,188,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 191; @symbol_moduledef = [prompt_color_light__body,191,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 191; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 193 18 ]
+                symbol [ Graphics %tmp.27 193 31 39 ];
+                %tmp.27 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.28 193 40 57 ];
+                %tmp.28 = getv %tmp.27 :COLOR_TRANSPARENT;
+                putv self :background %tmp.28;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 192; @position = 18; @symbol_constdef = [color,192,18,23]; @symbol_type<0> = [Number,192,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 193; @position = 18; @symbol_constdef = [background,193,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 196; @symbol_moduledef = [system_loc__subwindow,196,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 196; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 197; @position = 18; @symbol_constdef = [exclude,197,18,25]; @symbol_type<0> = [Boolean,197,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 200; @symbol_moduledef = [system_icon_light__warning,200,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 200; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 201; @position = 18; @symbol_constdef = [filename,201,18,26]; @symbol_type<0> = [String,201,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__warning.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 202; @position = 18; @symbol_constdef = [dithering,202,18,27]; @symbol_type<0> = [String,202,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 205; @symbol_moduledef = [confirmation_color_light__body,205,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 205; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 207 18 ]
+                symbol [ Graphics %tmp.29 207 31 39 ];
+                %tmp.29 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.30 207 40 57 ];
+                %tmp.30 = getv %tmp.29 :COLOR_TRANSPARENT;
+                putv self :background %tmp.30;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 206; @position = 18; @symbol_constdef = [color,206,18,23]; @symbol_type<0> = [Number,206,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 207; @position = 18; @symbol_constdef = [background,207,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 210; @symbol_moduledef = [confirmation_icon_light__hint_keep,210,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 210; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 211; @position = 18; @symbol_constdef = [filename,211,18,26]; @symbol_type<0> = [String,211,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 212; @position = 18; @symbol_constdef = [dithering,212,18,27]; @symbol_type<0> = [String,212,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 215; @symbol_moduledef = [activity_color_light__background,215,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 215; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 216; @position = 18; @symbol_constdef = [color,216,18,23]; @symbol_type<0> = [Number,216,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 217; @position = 18; @symbol_constdef = [background,217,18,28]; @symbol_type<0> = [Number,217,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 220; @symbol_moduledef = [system_icon_positive__hint_button_right_top,220,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 220; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 221; @position = 18; @symbol_constdef = [filename,221,18,26]; @symbol_type<0> = [String,221,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_positive__hint_button_right_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 222; @position = 18; @symbol_constdef = [dithering,222,18,27]; @symbol_type<0> = [String,222,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 225; @symbol_moduledef = [system_size__screen,225,15,34]; ]
+        module system_size__screen {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 225; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 226; @position = 18; @symbol_constdef = [width,226,18,23]; @symbol_type<0> = [Number,226,27,33]; ]
+            const width as Number = 260;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 227; @position = 18; @symbol_constdef = [height,227,18,24]; @symbol_type<0> = [Number,227,28,34]; ]
+            const height as Number = 260;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 230; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,230,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 230; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 231; @position = 18; @symbol_constdef = [filename,231,18,26]; @symbol_type<0> = [String,231,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__hint_button_right_bottom.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 232; @position = 18; @symbol_constdef = [dithering,232,18,27]; @symbol_type<0> = [String,232,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 235; @symbol_moduledef = [system_color_light__background,235,15,45]; ]
+        module system_color_light__background {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 235; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 236; @position = 18; @symbol_constdef = [color,236,18,23]; @symbol_type<0> = [Number,236,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 237; @position = 18; @symbol_constdef = [background,237,18,28]; @symbol_type<0> = [Number,237,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 240; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,240,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 240; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 241; @position = 18; @symbol_constdef = [filename,241,18,26]; @symbol_type<0> = [String,241,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 242; @position = 18; @symbol_constdef = [dithering,242,18,27]; @symbol_type<0> = [String,242,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 245; @symbol_moduledef = [confirmation_loc__hint_confirm,245,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 245; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 246; @position = 18; @symbol_constdef = [x,246,18,19]; @symbol_type<0> = [Number,246,23,29]; ]
+            const x as Number = 210;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 247; @position = 18; @symbol_constdef = [y,247,18,19]; @symbol_type<0> = [Number,247,23,29]; ]
+            const y as Number = 48;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 250; @symbol_moduledef = [activity_color_dark__text,250,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 250; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 252 18 ]
+                symbol [ Graphics %tmp.31 252 31 39 ];
+                %tmp.31 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.32 252 40 57 ];
+                %tmp.32 = getv %tmp.31 :COLOR_TRANSPARENT;
+                putv self :background %tmp.32;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 251; @position = 18; @symbol_constdef = [color,251,18,23]; @symbol_type<0> = [Number,251,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 252; @position = 18; @symbol_constdef = [background,252,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 255; @symbol_moduledef = [confirmation_input__keep,255,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 255; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 256 18 ]
+                symbol [ WatchUi %tmp.33 256 27 34 ];
+                %tmp.33 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.34 256 35 43 ];
+                %tmp.34 = getv %tmp.33 :KEY_DOWN;
+                putv self :button %tmp.34;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 256; @position = 18; @symbol_constdef = [button,256,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 259; @symbol_moduledef = [prompt_loc__body_with_title,259,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 259; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 260; @position = 18; @symbol_constdef = [x,260,18,19]; @symbol_type<0> = [Number,260,23,29]; ]
+            const x as Number = 26;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 261; @position = 18; @symbol_constdef = [y,261,18,19]; @symbol_type<0> = [Number,261,23,29]; ]
+            const y as Number = 78;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 264; @symbol_moduledef = [system_icon_dark__search,264,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 264; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 265; @position = 18; @symbol_constdef = [filename,265,18,26]; @symbol_type<0> = [String,265,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__search.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 266; @position = 18; @symbol_constdef = [compress,266,18,26]; @symbol_type<0> = [String,266,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 267; @position = 18; @symbol_constdef = [dithering,267,18,27]; @symbol_type<0> = [String,267,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 268; @position = 18; @symbol_constdef = [automaticPalette,268,18,34]; @symbol_type<0> = [String,268,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 271; @symbol_moduledef = [activity_color_light__text,271,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 271; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 273 18 ]
+                symbol [ Graphics %tmp.35 273 31 39 ];
+                %tmp.35 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.36 273 40 57 ];
+                %tmp.36 = getv %tmp.35 :COLOR_TRANSPARENT;
+                putv self :background %tmp.36;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 272; @position = 18; @symbol_constdef = [color,272,18,23]; @symbol_type<0> = [Number,272,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 273; @position = 18; @symbol_constdef = [background,273,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 276; @symbol_moduledef = [confirmation_icon__hint_keep,276,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 276; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 277; @position = 18; @symbol_constdef = [filename,277,18,26]; @symbol_type<0> = [String,277,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 278; @position = 18; @symbol_constdef = [dithering,278,18,27]; @symbol_type<0> = [String,278,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 281; @symbol_moduledef = [system_icon_dark__save,281,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 281; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 282; @position = 18; @symbol_constdef = [filename,282,18,26]; @symbol_type<0> = [String,282,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__save.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 283; @position = 18; @symbol_constdef = [compress,283,18,26]; @symbol_type<0> = [String,283,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 284; @position = 18; @symbol_constdef = [dithering,284,18,27]; @symbol_type<0> = [String,284,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 285; @position = 18; @symbol_constdef = [automaticPalette,285,18,34]; @symbol_type<0> = [String,285,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 288; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,288,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 288; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 289; @position = 18; @symbol_constdef = [filename,289,18,26]; @symbol_type<0> = [String,289,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__hint_button_left_middle.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 290; @position = 18; @symbol_constdef = [dithering,290,18,27]; @symbol_type<0> = [String,290,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 293; @symbol_moduledef = [system_icon_light__search,293,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 293; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 294; @position = 18; @symbol_constdef = [filename,294,18,26]; @symbol_type<0> = [String,294,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__search.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 295; @position = 18; @symbol_constdef = [dithering,295,18,27]; @symbol_type<0> = [String,295,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 298; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,298,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 298; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 299; @position = 18; @symbol_constdef = [filename,299,18,26]; @symbol_type<0> = [String,299,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__hint_button_left_bottom.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 300; @position = 18; @symbol_constdef = [dithering,300,18,27]; @symbol_type<0> = [String,300,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 303; @symbol_moduledef = [system_icon_positive__hint_button_left_top,303,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 303; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 304; @position = 18; @symbol_constdef = [filename,304,18,26]; @symbol_type<0> = [String,304,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_positive_hint_button_left_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 305; @position = 18; @symbol_constdef = [dithering,305,18,27]; @symbol_type<0> = [String,305,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 308; @symbol_moduledef = [system_loc__hint_button_right_bottom,308,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 308; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 309; @position = 18; @symbol_constdef = [x,309,18,19]; @symbol_type<0> = [Number,309,23,29]; ]
+            const x as Number = 225;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 310; @position = 18; @symbol_constdef = [y,310,18,19]; @symbol_type<0> = [Number,310,23,29]; ]
+            const y as Number = 172;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 313; @symbol_moduledef = [confirmation_icon_dark__hint_reject,313,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 313; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 314; @position = 18; @symbol_constdef = [filename,314,18,26]; @symbol_type<0> = [String,314,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 315; @position = 18; @symbol_constdef = [dithering,315,18,27]; @symbol_type<0> = [String,315,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 318; @symbol_moduledef = [confirmation_color_dark__body,318,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 318; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 320 18 ]
+                symbol [ Graphics %tmp.37 320 31 39 ];
+                %tmp.37 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.38 320 40 57 ];
+                %tmp.38 = getv %tmp.37 :COLOR_TRANSPARENT;
+                putv self :background %tmp.38;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 319; @position = 18; @symbol_constdef = [color,319,18,23]; @symbol_type<0> = [Number,319,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 320; @position = 18; @symbol_constdef = [background,320,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 323; @symbol_moduledef = [confirmation_icon_light__hint_confirm,323,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 323; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 324; @position = 18; @symbol_constdef = [filename,324,18,26]; @symbol_type<0> = [String,324,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 325; @position = 18; @symbol_constdef = [dithering,325,18,27]; @symbol_type<0> = [String,325,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 328; @symbol_moduledef = [prompt_color_dark__title,328,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 328; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 330 18 ]
+                symbol [ Graphics %tmp.39 330 31 39 ];
+                %tmp.39 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.40 330 40 57 ];
+                %tmp.40 = getv %tmp.39 :COLOR_TRANSPARENT;
+                putv self :background %tmp.40;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 329; @position = 18; @symbol_constdef = [color,329,18,23]; @symbol_type<0> = [Number,329,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 330; @position = 18; @symbol_constdef = [background,330,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 333; @symbol_moduledef = [system_icon_destructive__cancel,333,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 333; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 334; @position = 18; @symbol_constdef = [filename,334,18,26]; @symbol_type<0> = [String,334,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__cancel.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 335; @position = 18; @symbol_constdef = [dithering,335,18,27]; @symbol_type<0> = [String,335,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 338; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,338,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 338; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 339; @position = 18; @symbol_constdef = [filename,339,18,26]; @symbol_type<0> = [String,339,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__hint_button_right_bottom.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 340; @position = 18; @symbol_constdef = [dithering,340,18,27]; @symbol_type<0> = [String,340,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 343; @symbol_moduledef = [prompt_loc__title,343,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 343; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 344; @position = 18; @symbol_constdef = [x,344,18,19]; @symbol_type<0> = [Number,344,23,29]; ]
+            const x as Number = 26;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 345; @position = 18; @symbol_constdef = [y,345,18,19]; @symbol_type<0> = [Number,345,23,29]; ]
+            const y as Number = 19;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 348; @symbol_moduledef = [confirmation_font_enhanced_readability__body,348,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 348; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 349; @position = 18; @symbol_constdef = [exclude,349,18,25]; @symbol_type<0> = [Boolean,349,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 352; @symbol_moduledef = [prompt_color_light__title,352,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 352; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 354 18 ]
+                symbol [ Graphics %tmp.41 354 31 39 ];
+                %tmp.41 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.42 354 40 57 ];
+                %tmp.42 = getv %tmp.41 :COLOR_TRANSPARENT;
+                putv self :background %tmp.42;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 353; @position = 18; @symbol_constdef = [color,353,18,23]; @symbol_type<0> = [Number,353,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 354; @position = 18; @symbol_constdef = [background,354,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 357; @symbol_moduledef = [system_icon_dark__hint_button_right_top,357,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 357; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 358; @position = 18; @symbol_constdef = [filename,358,18,26]; @symbol_type<0> = [String,358,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__hint_button_right_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 359; @position = 18; @symbol_constdef = [dithering,359,18,27]; @symbol_type<0> = [String,359,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 362; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,362,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 362; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 363; @position = 18; @symbol_constdef = [filename,363,18,26]; @symbol_type<0> = [String,363,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__hint_button_left_middle.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 364; @position = 18; @symbol_constdef = [dithering,364,18,27]; @symbol_type<0> = [String,364,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 367; @symbol_moduledef = [confirmation_icon_dark__hint_keep,367,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 367; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 368; @position = 18; @symbol_constdef = [filename,368,18,26]; @symbol_type<0> = [String,368,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 369; @position = 18; @symbol_constdef = [dithering,369,18,27]; @symbol_type<0> = [String,369,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 372; @symbol_moduledef = [system_icon_light__cancel,372,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 372; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 373; @position = 18; @symbol_constdef = [filename,373,18,26]; @symbol_type<0> = [String,373,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__cancel.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 374; @position = 18; @symbol_constdef = [dithering,374,18,27]; @symbol_type<0> = [String,374,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 377; @symbol_moduledef = [confirmation_icon_light__hint_reject,377,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 377; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 378; @position = 18; @symbol_constdef = [filename,378,18,26]; @symbol_type<0> = [String,378,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 379; @position = 18; @symbol_constdef = [dithering,379,18,27]; @symbol_type<0> = [String,379,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 382; @symbol_moduledef = [system_icon_light__about,382,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 382; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 383; @position = 18; @symbol_constdef = [filename,383,18,26]; @symbol_type<0> = [String,383,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__about.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 384; @position = 18; @symbol_constdef = [dithering,384,18,27]; @symbol_type<0> = [String,384,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 387; @symbol_moduledef = [system_size__toast_icon,387,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 387; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 388; @position = 18; @symbol_constdef = [scaleX,388,18,24]; @symbol_type<0> = [Number,388,28,34]; ]
+            const scaleX as Number = 40;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 389; @position = 18; @symbol_constdef = [scaleY,389,18,24]; @symbol_type<0> = [Number,389,28,34]; ]
+            const scaleY as Number = 40;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 390; @position = 18; @symbol_constdef = [scaleRelativeTo,390,18,33]; @symbol_type<0> = [String,390,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 393; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,393,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 393; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 394; @position = 18; @symbol_constdef = [exclude,394,18,25]; @symbol_type<0> = [Boolean,394,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 397; @symbol_moduledef = [confirmation_icon__hint_reject,397,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 397; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 398; @position = 18; @symbol_constdef = [filename,398,18,26]; @symbol_type<0> = [String,398,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 399; @position = 18; @symbol_constdef = [dithering,399,18,27]; @symbol_type<0> = [String,399,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 402; @symbol_moduledef = [system_icon_light__hint_action_menu,402,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 402; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 403; @position = 18; @symbol_constdef = [filename,403,18,26]; @symbol_type<0> = [String,403,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__hint_button_right_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 404; @position = 18; @symbol_constdef = [dithering,404,18,27]; @symbol_type<0> = [String,404,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 407; @symbol_moduledef = [system_icon_light__hint_button_right_middle,407,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 407; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 408; @position = 18; @symbol_constdef = [exclude,408,18,25]; @symbol_type<0> = [Boolean,408,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 411; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,411,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 411; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 412; @position = 18; @symbol_constdef = [exclude,412,18,25]; @symbol_type<0> = [Boolean,412,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 415; @symbol_moduledef = [confirmation_loc__hint_reject,415,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 415; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 416; @position = 18; @symbol_constdef = [x,416,18,19]; @symbol_type<0> = [Number,416,23,29]; ]
+            const x as Number = 10;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 417; @position = 18; @symbol_constdef = [y,417,18,19]; @symbol_type<0> = [Number,417,23,29]; ]
+            const y as Number = 172;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 418; @position = 18; @symbol_constdef = [horizontalJustification,418,18,41]; @symbol_type<0> = [String,418,45,51]; ]
+            const horizontalJustification as String = "left";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 421; @symbol_moduledef = [confirmation_icon_dark__hint_delete,421,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 421; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 422; @position = 18; @symbol_constdef = [filename,422,18,26]; @symbol_type<0> = [String,422,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 423; @position = 18; @symbol_constdef = [dithering,423,18,27]; @symbol_type<0> = [String,423,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 426; @symbol_moduledef = [activity_color_dark__background,426,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 426; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 427; @position = 18; @symbol_constdef = [color,427,18,23]; @symbol_type<0> = [Number,427,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 428; @position = 18; @symbol_constdef = [background,428,18,28]; @symbol_type<0> = [Number,428,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 431; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,431,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 431; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 432; @position = 18; @symbol_constdef = [filename,432,18,26]; @symbol_type<0> = [String,432,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__hint_button_left_bottom.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 433; @position = 18; @symbol_constdef = [dithering,433,18,27]; @symbol_type<0> = [String,433,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 436; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,436,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 436; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 437; @position = 18; @symbol_constdef = [filename,437,18,26]; @symbol_type<0> = [String,437,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_positive__hint_button_left_middle.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 438; @position = 18; @symbol_constdef = [dithering,438,18,27]; @symbol_type<0> = [String,438,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 441; @symbol_moduledef = [system_size__menu_icon,441,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 441; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 442; @position = 18; @symbol_constdef = [scaleX,442,18,24]; @symbol_type<0> = [Number,442,28,34]; ]
+            const scaleX as Number = 40;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 443; @position = 18; @symbol_constdef = [scaleY,443,18,24]; @symbol_type<0> = [Number,443,28,34]; ]
+            const scaleY as Number = 40;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 444; @position = 18; @symbol_constdef = [scaleRelativeTo,444,18,33]; @symbol_type<0> = [String,444,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 447; @symbol_moduledef = [system_icon_destructive__warning,447,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 447; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 448; @position = 18; @symbol_constdef = [filename,448,18,26]; @symbol_type<0> = [String,448,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_destructive__warning.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 449; @position = 18; @symbol_constdef = [dithering,449,18,27]; @symbol_type<0> = [String,449,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 452; @symbol_moduledef = [system_loc__hint_button_right_middle,452,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 452; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 453; @position = 18; @symbol_constdef = [exclude,453,18,25]; @symbol_type<0> = [Boolean,453,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 456; @symbol_moduledef = [system_icon_dark__cancel,456,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 456; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 457; @position = 18; @symbol_constdef = [filename,457,18,26]; @symbol_type<0> = [String,457,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__cancel.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 458; @position = 18; @symbol_constdef = [compress,458,18,26]; @symbol_type<0> = [String,458,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 459; @position = 18; @symbol_constdef = [dithering,459,18,27]; @symbol_type<0> = [String,459,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 460; @position = 18; @symbol_constdef = [automaticPalette,460,18,34]; @symbol_type<0> = [String,460,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 463; @symbol_moduledef = [prompt_size__body_with_title,463,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 463; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 464; @position = 18; @symbol_constdef = [width,464,18,23]; @symbol_type<0> = [Number,464,27,33]; ]
+            const width as Number = 208;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 465; @position = 18; @symbol_constdef = [height,465,18,24]; @symbol_type<0> = [Number,465,28,34]; ]
+            const height as Number = 156;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 468; @symbol_moduledef = [system_loc__hint_button_right_top,468,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 468; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 469; @position = 18; @symbol_constdef = [x,469,18,19]; @symbol_type<0> = [Number,469,23,29]; ]
+            const x as Number = 225;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 470; @position = 18; @symbol_constdef = [y,470,18,19]; @symbol_type<0> = [Number,470,23,29]; ]
+            const y as Number = 48;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 473; @symbol_moduledef = [system_color_light__text,473,15,39]; ]
+        module system_color_light__text {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 473; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 475 18 ]
+                symbol [ Graphics %tmp.43 475 31 39 ];
+                %tmp.43 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.44 475 40 57 ];
+                %tmp.44 = getv %tmp.43 :COLOR_TRANSPARENT;
+                putv self :background %tmp.44;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 474; @position = 18; @symbol_constdef = [color,474,18,23]; @symbol_type<0> = [Number,474,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 475; @position = 18; @symbol_constdef = [background,475,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 478; @symbol_moduledef = [system_icon_light__check,478,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 478; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 479; @position = 18; @symbol_constdef = [filename,479,18,26]; @symbol_type<0> = [String,479,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__check.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 480; @position = 18; @symbol_constdef = [dithering,480,18,27]; @symbol_type<0> = [String,480,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 483; @symbol_moduledef = [confirmation_input__reject,483,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 483; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 484 18 ]
+                symbol [ WatchUi %tmp.45 484 27 34 ];
+                %tmp.45 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.46 484 35 43 ];
+                %tmp.46 = getv %tmp.45 :KEY_DOWN;
+                putv self :button %tmp.46;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 484; @position = 18; @symbol_constdef = [button,484,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 487; @symbol_moduledef = [system_icon_light__revert,487,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 487; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 488; @position = 18; @symbol_constdef = [filename,488,18,26]; @symbol_type<0> = [String,488,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__revert.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 489; @position = 18; @symbol_constdef = [dithering,489,18,27]; @symbol_type<0> = [String,489,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 492; @symbol_moduledef = [system_size__subwindow,492,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 492; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 493; @position = 18; @symbol_constdef = [exclude,493,18,25]; @symbol_type<0> = [Boolean,493,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 496; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,496,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 496; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 497; @position = 18; @symbol_constdef = [filename,497,18,26]; @symbol_type<0> = [String,497,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_positive__hint_button_left_bottom.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 498; @position = 18; @symbol_constdef = [dithering,498,18,27]; @symbol_type<0> = [String,498,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 501; @symbol_moduledef = [system_icon_dark__check,501,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 501; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 502; @position = 18; @symbol_constdef = [filename,502,18,26]; @symbol_type<0> = [String,502,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__check.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 503; @position = 18; @symbol_constdef = [compress,503,18,26]; @symbol_type<0> = [String,503,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 504; @position = 18; @symbol_constdef = [dithering,504,18,27]; @symbol_type<0> = [String,504,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 505; @position = 18; @symbol_constdef = [automaticPalette,505,18,34]; @symbol_type<0> = [String,505,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 508; @symbol_moduledef = [confirmation_loc__hint_keep,508,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 508; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 509; @position = 18; @symbol_constdef = [x,509,18,19]; @symbol_type<0> = [Number,509,23,29]; ]
+            const x as Number = 10;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 510; @position = 18; @symbol_constdef = [y,510,18,19]; @symbol_type<0> = [Number,510,23,29]; ]
+            const y as Number = 172;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 511; @position = 18; @symbol_constdef = [horizontalJustification,511,18,41]; @symbol_type<0> = [String,511,45,51]; ]
+            const horizontalJustification as String = "left";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 514; @symbol_moduledef = [confirmation_loc__hint_delete,514,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 514; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 515; @position = 18; @symbol_constdef = [x,515,18,19]; @symbol_type<0> = [Number,515,23,29]; ]
+            const x as Number = 210;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 516; @position = 18; @symbol_constdef = [y,516,18,19]; @symbol_type<0> = [Number,516,23,29]; ]
+            const y as Number = 48;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 519; @symbol_moduledef = [system_icon_positive__hint_action_menu,519,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 519; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 520; @position = 18; @symbol_constdef = [filename,520,18,26]; @symbol_type<0> = [String,520,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_positive__hint_button_right_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 521; @position = 18; @symbol_constdef = [dithering,521,18,27]; @symbol_type<0> = [String,521,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 524; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,524,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 524; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 525; @position = 18; @symbol_constdef = [exclude,525,18,25]; @symbol_type<0> = [Boolean,525,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 528; @symbol_moduledef = [system_icon_light__hint_button_left_middle,528,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 528; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 529; @position = 18; @symbol_constdef = [filename,529,18,26]; @symbol_type<0> = [String,529,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__hint_button_left_middle.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 530; @position = 18; @symbol_constdef = [dithering,530,18,27]; @symbol_type<0> = [String,530,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 533; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,533,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 533; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 534; @position = 18; @symbol_constdef = [filename,534,18,26]; @symbol_type<0> = [String,534,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__hint_button_right_bottom.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 535; @position = 18; @symbol_constdef = [dithering,535,18,27]; @symbol_type<0> = [String,535,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 538; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,538,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 538; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 539; @position = 18; @symbol_constdef = [filename,539,18,26]; @symbol_type<0> = [String,539,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_positive__hint_button_right_bottom.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 540; @position = 18; @symbol_constdef = [dithering,540,18,27]; @symbol_type<0> = [String,540,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 543; @symbol_moduledef = [system_icon_dark__revert,543,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 543; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 544; @position = 18; @symbol_constdef = [filename,544,18,26]; @symbol_type<0> = [String,544,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__revert.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 545; @position = 18; @symbol_constdef = [compress,545,18,26]; @symbol_type<0> = [String,545,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 546; @position = 18; @symbol_constdef = [dithering,546,18,27]; @symbol_type<0> = [String,546,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 547; @position = 18; @symbol_constdef = [automaticPalette,547,18,34]; @symbol_type<0> = [String,547,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 550; @symbol_moduledef = [confirmation_icon_light__hint_delete,550,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 550; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 551; @position = 18; @symbol_constdef = [filename,551,18,26]; @symbol_type<0> = [String,551,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 552; @position = 18; @symbol_constdef = [dithering,552,18,27]; @symbol_type<0> = [String,552,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 555; @symbol_moduledef = [system_icon_dark__question,555,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 555; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 556; @position = 18; @symbol_constdef = [filename,556,18,26]; @symbol_type<0> = [String,556,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__question.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 557; @position = 18; @symbol_constdef = [compress,557,18,26]; @symbol_type<0> = [String,557,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 558; @position = 18; @symbol_constdef = [dithering,558,18,27]; @symbol_type<0> = [String,558,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 559; @position = 18; @symbol_constdef = [automaticPalette,559,18,34]; @symbol_type<0> = [String,559,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 562; @symbol_moduledef = [system_icon_light__discard,562,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 562; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 563; @position = 18; @symbol_constdef = [filename,563,18,26]; @symbol_type<0> = [String,563,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__discard.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 564; @position = 18; @symbol_constdef = [dithering,564,18,27]; @symbol_type<0> = [String,564,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 567; @symbol_moduledef = [device_info,567,15,26]; ]
+        module device_info {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 567; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 569 18 ]
+                symbol [ Toybox %tmp.48 569 32 38 ];
+                %tmp.48 = getv ? :Toybox;
+                symbol [ System %tmp.49 569 39 45 ];
+                %tmp.49 = getv %tmp.48 :System;
+                symbol [ SCREEN_SHAPE_ROUND %tmp.50 569 46 64 ];
+                %tmp.50 = getv %tmp.49 :SCREEN_SHAPE_ROUND;
+                putv self :screenShape %tmp.50;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 568; @position = 18; @symbol_constdef = [screenWidth,568,18,29]; @symbol_type<0> = [Number,568,33,39]; ]
+            const screenWidth as Number = 260;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 569; @position = 18; @symbol_constdef = [screenShape,569,18,29]; ]
+            const screenShape;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 570; @position = 18; @symbol_constdef = [hasNightMode,570,18,30]; @symbol_type<0> = [Boolean,570,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 571; @position = 18; @symbol_constdef = [hasGpu,571,18,24]; @symbol_type<0> = [Boolean,571,28,35]; ]
+            const hasGpu as Boolean = false;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 572; @position = 18; @symbol_constdef = [screenHeight,572,18,30]; @symbol_type<0> = [Number,572,34,40]; ]
+            const screenHeight as Number = 260;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 573; @position = 18; @symbol_constdef = [hasTouchScreen,573,18,32]; @symbol_type<0> = [Boolean,573,36,43]; ]
+            const hasTouchScreen as Boolean = false;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 574; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,574,18,44]; @symbol_type<0> = [Boolean,574,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = false;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 577; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,577,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 577; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 578; @position = 18; @symbol_constdef = [filename,578,18,26]; @symbol_type<0> = [String,578,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 579; @position = 18; @symbol_constdef = [dithering,579,18,27]; @symbol_type<0> = [String,579,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 582; @symbol_moduledef = [prompt_font__body_no_title,582,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 582; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 583 18 ]
+                symbol [ Graphics %tmp.51 583 34 42 ];
+                %tmp.51 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.52 583 43 62 ];
+                %tmp.52 = getv %tmp.51 :TEXT_JUSTIFY_CENTER;
+                symbol [ Graphics %tmp.53 583 63 71 ];
+                %tmp.53 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.54 583 72 92 ];
+                %tmp.54 = getv %tmp.53 :TEXT_JUSTIFY_VCENTER;
+                %tmp.55 = bitor %tmp.52 %tmp.54;
+                putv self :justification %tmp.55;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 584 18 ]
+                symbol [ Graphics %tmp.56 584 25 33 ];
+                %tmp.56 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.57 584 34 43 ];
+                %tmp.57 = getv %tmp.56 :FONT_TINY;
+                putv self :font %tmp.57;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 583; @position = 18; @symbol_constdef = [justification,583,18,31]; ]
+            const justification;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 584; @position = 18; @symbol_constdef = [font,584,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 587; @symbol_moduledef = [prompt_size__title_icon,587,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 587; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 588; @position = 18; @symbol_constdef = [scaleX,588,18,24]; @symbol_type<0> = [Float,588,28,33]; ]
+            const scaleX as Float = 0.15;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 589; @position = 18; @symbol_constdef = [scaleRelativeTo,589,18,33]; @symbol_type<0> = [String,589,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 592; @symbol_moduledef = [system_icon_dark__warning,592,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 592; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 593; @position = 18; @symbol_constdef = [filename,593,18,26]; @symbol_type<0> = [String,593,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_dark__warning.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 594; @position = 18; @symbol_constdef = [compress,594,18,26]; @symbol_type<0> = [String,594,30,36]; ]
+            const compress as String = "true";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 595; @position = 18; @symbol_constdef = [dithering,595,18,27]; @symbol_type<0> = [String,595,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 596; @position = 18; @symbol_constdef = [automaticPalette,596,18,34]; @symbol_type<0> = [String,596,38,44]; ]
+            const automaticPalette as String = "true";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 599; @symbol_moduledef = [prompt_loc__title_icon,599,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 599; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 600; @position = 18; @symbol_constdef = [x,600,18,19]; @symbol_type<0> = [Number,600,23,29]; ]
+            const x as Number = 130;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 601; @position = 18; @symbol_constdef = [y,601,18,19]; @symbol_type<0> = [Number,601,23,29]; ]
+            const y as Number = 39;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 602; @position = 18; @symbol_constdef = [horizontalJustification,602,18,41]; @symbol_type<0> = [String,602,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 603; @position = 18; @symbol_constdef = [verticalJustification,603,18,39]; @symbol_type<0> = [String,603,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 606; @symbol_moduledef = [prompt_font_enhanced_readability__title,606,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 606; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 607; @position = 18; @symbol_constdef = [exclude,607,18,25]; @symbol_type<0> = [Boolean,607,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 610; @symbol_moduledef = [prompt_color_dark__body,610,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 610; ]
+            <init> {
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen" 612 18 ]
+                symbol [ Graphics %tmp.58 612 31 39 ];
+                %tmp.58 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.59 612 40 57 ];
+                %tmp.59 = getv %tmp.58 :COLOR_TRANSPARENT;
+                putv self :background %tmp.59;
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 611; @position = 18; @symbol_constdef = [color,611,18,23]; @symbol_type<0> = [Number,611,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 612; @position = 18; @symbol_constdef = [background,612,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 615; @symbol_moduledef = [confirmation_icon__hint_delete,615,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 615; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 616; @position = 18; @symbol_constdef = [filename,616,18,26]; @symbol_type<0> = [String,616,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 617; @position = 18; @symbol_constdef = [dithering,617,18,27]; @symbol_type<0> = [String,617,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 620; @symbol_moduledef = [system_icon_light__hint_button_right_top,620,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 620; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 621; @position = 18; @symbol_constdef = [filename,621,18,26]; @symbol_type<0> = [String,621,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_light__hint_button_right_top.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 622; @position = 18; @symbol_constdef = [dithering,622,18,27]; @symbol_type<0> = [String,622,31,37]; ]
+            const dithering as String = "none";
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 625; @symbol_moduledef = [confirmation_size__body,625,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 625; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 626; @position = 18; @symbol_constdef = [width,626,18,23]; @symbol_type<0> = [Number,626,27,33]; ]
+            const width as Number = 156;
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 627; @position = 18; @symbol_constdef = [height,627,18,24]; @symbol_type<0> = [Number,627,28,34]; ]
+            const height as Number = 156;
+        }
+        [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 630; @symbol_moduledef = [system_icon_positive__check,630,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 630; ]
+            <init> {
+            }
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 631; @position = 18; @symbol_constdef = [filename,631,18,26]; @symbol_type<0> = [String,631,30,36]; ]
+            const filename as String = "/Users/gerolf/Library/Application Support/Garmin/ConnectIQ/Devices/fenix6/system_icon_positive__check.svg";
+            [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 632; @position = 18; @symbol_constdef = [dithering,632,18,27]; @symbol_type<0> = [String,632,31,37]; ]
+            const dithering as String = "none";
+        }
+    }
+}
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/gen/006-B3289-00/source/Rez.mcgen"; @line = 1; ]
+<init> {
+}

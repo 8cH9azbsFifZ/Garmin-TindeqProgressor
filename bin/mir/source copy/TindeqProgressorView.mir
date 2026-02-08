@@ -1,0 +1,1859 @@
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; @symbol_usingAlias = [Ui,1,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Graphics,2,13,21]; @symbol_usingAlias = [Gfx,2,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [System,3,13,19]; @symbol_usingAlias = [Sys,3,23,26]; ]
+using Toybox.System as :Sys;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Lang,4,13,17]; @symbol_usingAlias = [Lang,4,21,25]; ]
+using Toybox.Lang as :Lang;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [BluetoothLowEnergy,5,13,31]; @symbol_usingAlias = [Ble,5,35,38]; ]
+using Toybox.BluetoothLowEnergy as :Ble;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 6; @symbol_usingdef<0> = [Toybox,6,6,12]; @symbol_usingdef<1> = [FitContributor,6,13,27]; @symbol_usingAlias = [Fit,6,31,34]; ]
+using Toybox.FitContributor as :Fit;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 8; @symbol_classdef = [TindeqProgressorView,8,6,26]; @symbol_extends<0> = [Ui,8,35,37]; @symbol_extends<1> = [DataField,8,38,47]; ]
+class TindeqProgressorView extends Ui.DataField {
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 8; ]
+    <init> {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 11; @position = 10; @symbol_constdef = [PROGRESSOR_SERVICE_UUID,11,10,33]; ]
+    const PROGRESSOR_SERVICE_UUID = "7e4e1701-1ea6-40c9-9dcc-13d34ffead57";
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 12; @position = 10; @symbol_constdef = [DATA_POINT_CHAR_UUID,12,10,30]; ]
+    const DATA_POINT_CHAR_UUID = "7e4e1703-1ea6-40c9-9dcc-13d34ffead57";
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 13; @position = 10; @symbol_constdef = [CTRL_POINT_CHAR_UUID,13,10,30]; ]
+    const CTRL_POINT_CHAR_UUID = "7e4e1702-1ea6-40c9-9dcc-13d34ffead57";
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 16; @position = 10; @symbol_constdef = [CMD_TARE_SCALE,16,10,24]; ]
+    const CMD_TARE_SCALE = 0x64;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 17; @position = 10; @symbol_constdef = [CMD_START_WEIGHT_MEAS,17,10,31]; ]
+    const CMD_START_WEIGHT_MEAS = 0x65;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 18; @position = 10; @symbol_constdef = [CMD_STOP_WEIGHT_MEAS,18,10,30]; ]
+    const CMD_STOP_WEIGHT_MEAS = 0x66;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 19; @position = 10; @symbol_constdef = [CMD_START_PEAK_RFD_MEAS,19,10,33]; ]
+    const CMD_START_PEAK_RFD_MEAS = 0x67;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 20; @position = 10; @symbol_constdef = [CMD_START_PEAK_RFD_MEAS_SERIES,20,10,40]; ]
+    const CMD_START_PEAK_RFD_MEAS_SERIES = 0x68;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 21; @position = 10; @symbol_constdef = [CMD_ADD_CALIB_POINT,21,10,29]; ]
+    const CMD_ADD_CALIB_POINT = 0x69;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 22; @position = 10; @symbol_constdef = [CMD_SAVE_CALIB,22,10,24]; ]
+    const CMD_SAVE_CALIB = 0x6A;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 23; @position = 10; @symbol_constdef = [CMD_GET_APP_VERSION,23,10,29]; ]
+    const CMD_GET_APP_VERSION = 0x6B;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 24; @position = 10; @symbol_constdef = [CMD_GET_ERROR_INFORMATION,24,10,35]; ]
+    const CMD_GET_ERROR_INFORMATION = 0x6C;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 25; @position = 10; @symbol_constdef = [CMD_CLR_ERROR_INFORMATION,25,10,35]; ]
+    const CMD_CLR_ERROR_INFORMATION = 0x6D;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 26; @position = 10; @symbol_constdef = [CMD_SLEEP,26,10,19]; ]
+    const CMD_SLEEP = 0x6E;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 27; @position = 10; @symbol_constdef = [CMD_GET_BATTERY_VOLTAGE,27,10,33]; ]
+    const CMD_GET_BATTERY_VOLTAGE = 0x6F;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 30; @position = 10; @symbol_constdef = [RSP_WEIGHT,30,10,20]; ]
+    const RSP_WEIGHT = 0xC8;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 31; @position = 10; @symbol_constdef = [RSP_PEAK_RFD,31,10,22]; ]
+    const RSP_PEAK_RFD = 0xC9;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 32; @position = 10; @symbol_constdef = [RSP_PEAK_RFD_SERIES,32,10,29]; ]
+    const RSP_PEAK_RFD_SERIES = 0xCA;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 33; @position = 10; @symbol_constdef = [RSP_LOW_PWR_WARNING,33,10,29]; ]
+    const RSP_LOW_PWR_WARNING = 0xCB;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 34; @position = 10; @symbol_constdef = [RSP_APP_VERSION,34,10,25]; ]
+    const RSP_APP_VERSION = 0xCC;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 35; @position = 10; @symbol_constdef = [RSP_ERROR_INFO,35,10,24]; ]
+    const RSP_ERROR_INFO = 0xCD;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 36; @position = 10; @symbol_constdef = [RSP_BATTERY_VOLTAGE,36,10,29]; ]
+    const RSP_BATTERY_VOLTAGE = 0xCE;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 38; @position = 15; @symbol_vardef = [mBleDelegate,38,15,27]; ]
+    protected
+    var mBleDelegate;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 39; @position = 15; @symbol_vardef = [mDevice,39,15,22]; ]
+    protected
+    var mDevice;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 40; @position = 15; @symbol_vardef = [mDataCharacteristic,40,15,34]; ]
+    protected
+    var mDataCharacteristic;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 41; @position = 15; @symbol_vardef = [mCtrlCharacteristic,41,15,34]; ]
+    protected
+    var mCtrlCharacteristic;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 43; @position = 15; @symbol_vardef = [mCurrentForce,43,15,28]; ]
+    protected
+    var mCurrentForce;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 44; @position = 15; @symbol_vardef = [mPeakForce,44,15,25]; ]
+    protected
+    var mPeakForce;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 45; @position = 15; @symbol_vardef = [mIsConnected,45,15,27]; ]
+    protected
+    var mIsConnected;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 46; @position = 15; @symbol_vardef = [mIsMeasuring,46,15,27]; ]
+    protected
+    var mIsMeasuring;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 47; @position = 15; @symbol_vardef = [mBatteryVoltage,47,15,30]; ]
+    protected
+    var mBatteryVoltage;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 48; @position = 15; @symbol_vardef = [mConnectionStatus,48,15,32]; ]
+    protected
+    var mConnectionStatus;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 50; @position = 15; @symbol_vardef = [mFitField,50,15,24]; ]
+    protected
+    var mFitField;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 52; @symbol_functiondef = [initialize,52,13,23]; ]
+    function initialize() as Void {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_52_26_73_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 53 8 ]
+        symbol [ DataField %tmp.2 53 8 17 ];
+        %tmp.2 = getv ? :DataField;
+        symbol [ initialize %tmp.3 53 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 55 8 ]
+        %tmp.4 = 0.0;
+        symbol [ mCurrentForce ? 55 8 21 ];
+        putv self :mCurrentForce %tmp.4;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 56 8 ]
+        %tmp.5 = 0.0;
+        symbol [ mPeakForce ? 56 8 18 ];
+        putv self :mPeakForce %tmp.5;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 57 8 ]
+        %tmp.6 = false;
+        symbol [ mIsConnected ? 57 8 20 ];
+        putv self :mIsConnected %tmp.6;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 58 8 ]
+        %tmp.7 = false;
+        symbol [ mIsMeasuring ? 58 8 20 ];
+        putv self :mIsMeasuring %tmp.7;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 59 8 ]
+        %tmp.8 = 0.0;
+        symbol [ mBatteryVoltage ? 59 8 23 ];
+        putv self :mBatteryVoltage %tmp.8;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 60 8 ]
+        %tmp.9 = "Suche...";
+        symbol [ mConnectionStatus ? 60 8 25 ];
+        putv self :mConnectionStatus %tmp.9;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 62 8 ]
+        symbol [ TindeqBleDelegate %tmp.13 62 27 44 ];
+        %tmp.13 = getv ? :TindeqBleDelegate;
+        %tmp.14 = self;
+        symbol [ self %tmp.14 62 45 49 ];
+        %tmp.10 = newc %tmp.13 (%tmp.14);
+        symbol [ mBleDelegate ? 62 8 20 ];
+        putv self :mBleDelegate %tmp.10;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 63 8 ]
+        symbol [ Ble %tmp.15 63 8 11 ];
+        %tmp.15 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ setDelegate %tmp.16 63 12 23 ];
+        %tmp.16 = getv function %tmp.15 :setDelegate;
+        symbol [ mBleDelegate %tmp.18 63 24 36 ];
+        %tmp.18 = getv ? :mBleDelegate;
+        invoke %tmp.15 %tmp.16(%tmp.18);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 66 8 ]
+        %tmp.19 = self;
+        symbol [ createField %tmp.20 66 20 31 ];
+        %tmp.20 = getv function %tmp.19 :createField;
+        %tmp.21 = "tindeq_force";
+        %tmp.22 = 0;
+        symbol [ Fit %tmp.23 69 12 15 ];
+        %tmp.23 = getm $.Toybox.FitContributor;
+        symbol [ DATA_TYPE_FLOAT %tmp.24 69 16 31 ];
+        %tmp.24 = getv %tmp.23 :DATA_TYPE_FLOAT;
+        %tmp.25 = newd 2;
+        %tmp.27 = const :mesgType;
+        symbol [ mesgType %tmp.27 70 14 22 const ];
+        symbol [ Fit %tmp.28 70 24 27 ];
+        %tmp.28 = getm $.Toybox.FitContributor;
+        symbol [ MESG_TYPE_RECORD %tmp.29 70 28 44 ];
+        %tmp.29 = getv %tmp.28 :MESG_TYPE_RECORD;
+        %tmp.30 = dup %tmp.25;
+        %tmp.31 = aputv %tmp.30 %tmp.27 %tmp.29;
+        %tmp.33 = const :units;
+        symbol [ units %tmp.33 70 47 52 const ];
+        %tmp.34 = "kg";
+        %tmp.35 = dup %tmp.31;
+        %tmp.36 = aputv %tmp.35 %tmp.33 %tmp.34;
+        %tmp.37 = invoke %tmp.19 %tmp.20(%tmp.21, %tmp.22, %tmp.24, %tmp.36);
+        symbol [ mFitField ? 66 8 17 ];
+        putv self :mFitField %tmp.37;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 72 8 ]
+        symbol [ mFitField %tmp.39 72 8 17 ];
+        %tmp.39 = getv ? :mFitField;
+        symbol [ setData %tmp.40 72 18 25 ];
+        %tmp.40 = getv function %tmp.39 :setData;
+        %tmp.41 = 0.0;
+        invoke %tmp.39 %tmp.40(%tmp.41);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_52_26_73_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 75; @symbol_functiondef = [onLayout,75,13,21]; @symbol_param<0> = [dc,75,22,24]; ]
+    function onLayout(dc) {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 79; @symbol_functiondef = [compute,79,13,20]; @symbol_param<0> = [info,79,21,25]; ]
+    function compute(info) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_79_27_84_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 81 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_8_83_8_if_stmt:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_12_81_45_begin:
+        symbol [ mIsMeasuring %tmp.2 81 12 24 ];
+        %tmp.2 = getv ? :mIsMeasuring;
+        bf %tmp.2 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_8_83_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_28_81_45_true:
+        symbol [ mCurrentForce %tmp.4 81 28 41 ];
+        %tmp.4 = getv ? :mCurrentForce;
+        %tmp.5 = null;
+        %tmp.6 = ne %tmp.4 %tmp.5;
+        push %tmp.6;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_28_81_45_end:
+        %tmp.7 = phi [%tmp.2 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_12_81_45_begin] [%tmp.6 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_28_81_45_true] [%tmp.7 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_28_81_45_end];
+        bf %tmp.7 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_8_83_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_8_83_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_51_83_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 82 12 ]
+        symbol [ mFitField %tmp.9 82 12 21 ];
+        %tmp.9 = getv ? :mFitField;
+        symbol [ setData %tmp.10 82 22 29 ];
+        %tmp.10 = getv function %tmp.9 :setData;
+        symbol [ mCurrentForce %tmp.12 82 30 43 ];
+        %tmp.12 = getv ? :mCurrentForce;
+        %tmp.13 = as %tmp.12 { (!Null) };
+        invoke %tmp.9 %tmp.10(%tmp.13);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_51_83_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_8_83_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_81_8_83_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_79_27_84_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 86; @symbol_functiondef = [onUpdate,86,13,21]; @symbol_param<0> = [dc,86,22,24]; ]
+    function onUpdate(dc) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 87 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 87 8 10 ];
+        symbol [ setColor %tmp.2 87 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Gfx %tmp.3 87 20 23 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.4 87 24 35 ];
+        %tmp.4 = getv %tmp.3 :COLOR_BLACK;
+        symbol [ Gfx %tmp.5 87 37 40 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 87 41 52 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 88 8 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 88 8 10 ];
+        symbol [ clear %tmp.8 88 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 90 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_stop" ]
+        %width.1 = local;
+        symbol [ width %width.1 90 12 17 ];
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 90 20 22 ];
+        symbol [ getWidth %tmp.10 90 23 31 ];
+        %tmp.10 = getv function %tmp.9 :getWidth;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        lputv %width.1 %tmp.11;
+        symbol [ width %width.1 90 12 17 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 91 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_stop" ]
+        %height.2 = local;
+        symbol [ height %height.2 91 12 18 ];
+        %tmp.12 = lgetv %dc;
+        symbol [ dc %tmp.12 91 21 23 ];
+        symbol [ getHeight %tmp.13 91 24 33 ];
+        %tmp.13 = getv function %tmp.12 :getHeight;
+        %tmp.14 = invoke %tmp.12 %tmp.13();
+        lputv %height.2 %tmp.14;
+        symbol [ height %height.2 91 12 18 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 92 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_stop" ]
+        %centerX.3 = local;
+        symbol [ centerX %centerX.3 92 12 19 ];
+        %tmp.15 = lgetv %width.1;
+        symbol [ width %tmp.15 92 22 27 ];
+        %tmp.16 = 2;
+        %tmp.17 = div %tmp.15 %tmp.16;
+        lputv %centerX.3 %tmp.17;
+        symbol [ centerX %centerX.3 92 12 19 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 93 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_stop" ]
+        %centerY.4 = local;
+        symbol [ centerY %centerY.4 93 12 19 ];
+        %tmp.18 = lgetv %height.2;
+        symbol [ height %tmp.18 93 22 28 ];
+        %tmp.19 = 2;
+        %tmp.20 = div %tmp.18 %tmp.19;
+        lputv %centerY.4 %tmp.20;
+        symbol [ centerY %centerY.4 93 12 19 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 96 8 ]
+        %tmp.21 = lgetv %dc;
+        symbol [ dc %tmp.21 96 8 10 ];
+        symbol [ setColor %tmp.22 96 11 19 ];
+        %tmp.22 = getv function %tmp.21 :setColor;
+        symbol [ Gfx %tmp.23 96 20 23 ];
+        %tmp.23 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.24 96 24 35 ];
+        %tmp.24 = getv %tmp.23 :COLOR_WHITE;
+        symbol [ Gfx %tmp.25 96 37 40 ];
+        %tmp.25 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.26 96 41 58 ];
+        %tmp.26 = getv %tmp.25 :COLOR_TRANSPARENT;
+        invoke %tmp.21 %tmp.22(%tmp.24, %tmp.26);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 97 8 ]
+        %tmp.27 = lgetv %dc;
+        symbol [ dc %tmp.27 97 8 10 ];
+        symbol [ drawText %tmp.28 97 11 19 ];
+        %tmp.28 = getv function %tmp.27 :drawText;
+        %tmp.29 = lgetv %centerX.3;
+        symbol [ centerX %tmp.29 97 20 27 ];
+        %tmp.30 = 10;
+        symbol [ Gfx %tmp.31 97 33 36 ];
+        %tmp.31 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.32 97 37 47 ];
+        %tmp.32 = getv %tmp.31 :FONT_SMALL;
+        %tmp.33 = "Tindeq";
+        symbol [ Gfx %tmp.34 97 59 62 ];
+        %tmp.34 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.35 97 63 82 ];
+        %tmp.35 = getv %tmp.34 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.27 %tmp.28(%tmp.29, %tmp.30, %tmp.32, %tmp.33, %tmp.35);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 100 8 ]
+        %tmp.36 = lgetv %dc;
+        symbol [ dc %tmp.36 100 8 10 ];
+        symbol [ setColor %tmp.37 100 11 19 ];
+        %tmp.37 = getv function %tmp.36 :setColor;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_begin:
+        symbol [ mIsConnected %tmp.39 100 20 32 ];
+        %tmp.39 = getv ? :mIsConnected;
+        bf %tmp.39 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_else_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_true:
+        symbol [ Gfx %tmp.40 100 35 38 ];
+        %tmp.40 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.41 100 39 50 ];
+        %tmp.41 = getv %tmp.40 :COLOR_GREEN;
+        push %tmp.41;
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_else_false:
+        symbol [ Gfx %tmp.42 100 53 56 ];
+        %tmp.42 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.43 100 57 66 ];
+        %tmp.43 = getv %tmp.42 :COLOR_RED;
+        push %tmp.43;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_end:
+        %tmp.44 = phi [%tmp.39 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_begin] [%tmp.41 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_true] [%tmp.43 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_else_false] [%tmp.44 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_100_20_100_57_end];
+        symbol [ Gfx %tmp.45 100 68 71 ];
+        %tmp.45 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.46 100 72 89 ];
+        %tmp.46 = getv %tmp.45 :COLOR_TRANSPARENT;
+        invoke %tmp.36 %tmp.37(%tmp.44, %tmp.46);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 101 8 ]
+        %tmp.47 = lgetv %dc;
+        symbol [ dc %tmp.47 101 8 10 ];
+        symbol [ drawText %tmp.48 101 11 19 ];
+        %tmp.48 = getv function %tmp.47 :drawText;
+        %tmp.49 = lgetv %centerX.3;
+        symbol [ centerX %tmp.49 101 20 27 ];
+        %tmp.50 = 30;
+        symbol [ Gfx %tmp.51 101 33 36 ];
+        %tmp.51 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.52 101 37 46 ];
+        %tmp.52 = getv %tmp.51 :FONT_TINY;
+        symbol [ mConnectionStatus %tmp.54 101 48 65 ];
+        %tmp.54 = getv ? :mConnectionStatus;
+        symbol [ Gfx %tmp.55 101 67 70 ];
+        %tmp.55 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.56 101 71 90 ];
+        %tmp.56 = getv %tmp.55 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.47 %tmp.48(%tmp.49, %tmp.50, %tmp.52, %tmp.54, %tmp.56);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 103 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_8_130_8_if_stmt:
+        symbol [ mIsConnected %tmp.58 103 12 24 ];
+        %tmp.58 = getv ? :mIsConnected;
+        bf %tmp.58 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_8_130_8_if_else_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_8_130_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_26_125_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 105 12 ]
+        %tmp.59 = lgetv %dc;
+        symbol [ dc %tmp.59 105 12 14 ];
+        symbol [ setColor %tmp.60 105 15 23 ];
+        %tmp.60 = getv function %tmp.59 :setColor;
+        symbol [ Gfx %tmp.61 105 24 27 ];
+        %tmp.61 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.62 105 28 39 ];
+        %tmp.62 = getv %tmp.61 :COLOR_WHITE;
+        symbol [ Gfx %tmp.63 105 41 44 ];
+        %tmp.63 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.64 105 45 62 ];
+        %tmp.64 = getv %tmp.63 :COLOR_TRANSPARENT;
+        invoke %tmp.59 %tmp.60(%tmp.62, %tmp.64);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 106 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_26_125_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_26_125_8_stop" ]
+        %forceText.5 = local;
+        symbol [ forceText %forceText.5 106 16 25 ];
+        symbol [ mCurrentForce %tmp.66 106 28 41 ];
+        %tmp.66 = getv ? :mCurrentForce;
+        symbol [ format %tmp.67 106 42 48 ];
+        %tmp.67 = getv function %tmp.66 :format;
+        %tmp.68 = "%.1f";
+        %tmp.69 = invoke %tmp.66 %tmp.67(%tmp.68);
+        lputv %forceText.5 %tmp.69;
+        symbol [ forceText %forceText.5 106 16 25 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 107 12 ]
+        %tmp.70 = lgetv %dc;
+        symbol [ dc %tmp.70 107 12 14 ];
+        symbol [ drawText %tmp.71 107 15 23 ];
+        %tmp.71 = getv function %tmp.70 :drawText;
+        %tmp.72 = lgetv %centerX.3;
+        symbol [ centerX %tmp.72 107 24 31 ];
+        %tmp.73 = lgetv %centerY.4;
+        symbol [ centerY %tmp.73 107 33 40 ];
+        %tmp.74 = 30;
+        %tmp.75 = sub %tmp.73 %tmp.74;
+        symbol [ Gfx %tmp.76 107 47 50 ];
+        %tmp.76 = getm $.Toybox.Graphics;
+        symbol [ FONT_NUMBER_HOT %tmp.77 107 51 66 ];
+        %tmp.77 = getv %tmp.76 :FONT_NUMBER_HOT;
+        %tmp.78 = lgetv %forceText.5;
+        symbol [ forceText %tmp.78 107 68 77 ];
+        symbol [ Gfx %tmp.79 107 79 82 ];
+        %tmp.79 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.80 107 83 102 ];
+        %tmp.80 = getv %tmp.79 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.70 %tmp.71(%tmp.72, %tmp.75, %tmp.77, %tmp.78, %tmp.80);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 108 12 ]
+        %tmp.81 = lgetv %dc;
+        symbol [ dc %tmp.81 108 12 14 ];
+        symbol [ drawText %tmp.82 108 15 23 ];
+        %tmp.82 = getv function %tmp.81 :drawText;
+        %tmp.83 = lgetv %centerX.3;
+        symbol [ centerX %tmp.83 108 24 31 ];
+        %tmp.84 = lgetv %centerY.4;
+        symbol [ centerY %tmp.84 108 33 40 ];
+        %tmp.85 = 10;
+        %tmp.86 = add %tmp.84 %tmp.85;
+        symbol [ Gfx %tmp.87 108 47 50 ];
+        %tmp.87 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.88 108 51 61 ];
+        %tmp.88 = getv %tmp.87 :FONT_SMALL;
+        %tmp.89 = "kg";
+        symbol [ Gfx %tmp.90 108 69 72 ];
+        %tmp.90 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.91 108 73 92 ];
+        %tmp.91 = getv %tmp.90 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.81 %tmp.82(%tmp.83, %tmp.86, %tmp.88, %tmp.89, %tmp.91);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 111 12 ]
+        %tmp.92 = lgetv %dc;
+        symbol [ dc %tmp.92 111 12 14 ];
+        symbol [ setColor %tmp.93 111 15 23 ];
+        %tmp.93 = getv function %tmp.92 :setColor;
+        symbol [ Gfx %tmp.94 111 24 27 ];
+        %tmp.94 = getm $.Toybox.Graphics;
+        symbol [ COLOR_YELLOW %tmp.95 111 28 40 ];
+        %tmp.95 = getv %tmp.94 :COLOR_YELLOW;
+        symbol [ Gfx %tmp.96 111 42 45 ];
+        %tmp.96 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.97 111 46 63 ];
+        %tmp.97 = getv %tmp.96 :COLOR_TRANSPARENT;
+        invoke %tmp.92 %tmp.93(%tmp.95, %tmp.97);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 112 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_26_125_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_26_125_8_stop" ]
+        %peakText.6 = local;
+        symbol [ peakText %peakText.6 112 16 24 ];
+        %tmp.98 = "Peak: ";
+        symbol [ mPeakForce %tmp.100 112 38 48 ];
+        %tmp.100 = getv ? :mPeakForce;
+        symbol [ format %tmp.101 112 49 55 ];
+        %tmp.101 = getv function %tmp.100 :format;
+        %tmp.102 = "%.1f";
+        %tmp.103 = invoke %tmp.100 %tmp.101(%tmp.102);
+        %tmp.104 = add %tmp.98 %tmp.103;
+        %tmp.105 = " kg";
+        %tmp.106 = add %tmp.104 %tmp.105;
+        lputv %peakText.6 %tmp.106;
+        symbol [ peakText %peakText.6 112 16 24 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 113 12 ]
+        %tmp.107 = lgetv %dc;
+        symbol [ dc %tmp.107 113 12 14 ];
+        symbol [ drawText %tmp.108 113 15 23 ];
+        %tmp.108 = getv function %tmp.107 :drawText;
+        %tmp.109 = lgetv %centerX.3;
+        symbol [ centerX %tmp.109 113 24 31 ];
+        %tmp.110 = lgetv %height.2;
+        symbol [ height %tmp.110 113 33 39 ];
+        %tmp.111 = 50;
+        %tmp.112 = sub %tmp.110 %tmp.111;
+        symbol [ Gfx %tmp.113 113 46 49 ];
+        %tmp.113 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.114 113 50 60 ];
+        %tmp.114 = getv %tmp.113 :FONT_SMALL;
+        %tmp.115 = lgetv %peakText.6;
+        symbol [ peakText %tmp.115 113 62 70 ];
+        symbol [ Gfx %tmp.116 113 72 75 ];
+        %tmp.116 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.117 113 76 95 ];
+        %tmp.117 = getv %tmp.116 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.107 %tmp.108(%tmp.109, %tmp.112, %tmp.114, %tmp.115, %tmp.117);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 116 12 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_12_119_12_if_stmt:
+        symbol [ mBatteryVoltage %tmp.119 116 16 31 ];
+        %tmp.119 = getv ? :mBatteryVoltage;
+        %tmp.120 = 0;
+        %tmp.121 = gt %tmp.119 %tmp.120;
+        bf %tmp.121 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_12_119_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_12_119_12_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_37_119_12_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 117 16 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_37_119_12_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_37_119_12_stop" ]
+        %battText.7 = local;
+        symbol [ battText %battText.7 117 20 28 ];
+        %tmp.122 = "Batt: ";
+        symbol [ mBatteryVoltage %tmp.124 117 42 57 ];
+        %tmp.124 = getv ? :mBatteryVoltage;
+        symbol [ format %tmp.125 117 58 64 ];
+        %tmp.125 = getv function %tmp.124 :format;
+        %tmp.126 = "%.1f";
+        %tmp.127 = invoke %tmp.124 %tmp.125(%tmp.126);
+        %tmp.128 = add %tmp.122 %tmp.127;
+        %tmp.129 = " V";
+        %tmp.130 = add %tmp.128 %tmp.129;
+        lputv %battText.7 %tmp.130;
+        symbol [ battText %battText.7 117 20 28 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 118 16 ]
+        %tmp.131 = lgetv %dc;
+        symbol [ dc %tmp.131 118 16 18 ];
+        symbol [ drawText %tmp.132 118 19 27 ];
+        %tmp.132 = getv function %tmp.131 :drawText;
+        %tmp.133 = lgetv %centerX.3;
+        symbol [ centerX %tmp.133 118 28 35 ];
+        %tmp.134 = lgetv %height.2;
+        symbol [ height %tmp.134 118 37 43 ];
+        %tmp.135 = 30;
+        %tmp.136 = sub %tmp.134 %tmp.135;
+        symbol [ Gfx %tmp.137 118 50 53 ];
+        %tmp.137 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.138 118 54 63 ];
+        %tmp.138 = getv %tmp.137 :FONT_TINY;
+        %tmp.139 = lgetv %battText.7;
+        symbol [ battText %tmp.139 118 65 73 ];
+        symbol [ Gfx %tmp.140 118 75 78 ];
+        %tmp.140 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.141 118 79 98 ];
+        %tmp.141 = getv %tmp.140 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.131 %tmp.132(%tmp.133, %tmp.136, %tmp.138, %tmp.139, %tmp.141);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_37_119_12_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_12_119_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_116_12_119_12_if_end:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 122 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_26_125_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_26_125_8_stop" ]
+        %statusText.8 = local;
+        symbol [ statusText %statusText.8 122 16 26 ];
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_begin:
+        symbol [ mIsMeasuring %tmp.143 122 29 41 ];
+        %tmp.143 = getv ? :mIsMeasuring;
+        bf %tmp.143 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_else_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_true:
+        %tmp.144 = "MESSUNG";
+        push %tmp.144;
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_else_false:
+        %tmp.145 = "BEREIT";
+        push %tmp.145;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_end:
+        %tmp.146 = phi [%tmp.143 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_begin] [%tmp.144 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_true] [%tmp.145 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_else_false] [%tmp.146 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_122_29_122_56_end];
+        lputv %statusText.8 %tmp.146;
+        symbol [ statusText %statusText.8 122 16 26 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 123 12 ]
+        %tmp.147 = lgetv %dc;
+        symbol [ dc %tmp.147 123 12 14 ];
+        symbol [ setColor %tmp.148 123 15 23 ];
+        %tmp.148 = getv function %tmp.147 :setColor;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_begin:
+        symbol [ mIsMeasuring %tmp.150 123 24 36 ];
+        %tmp.150 = getv ? :mIsMeasuring;
+        bf %tmp.150 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_else_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_true:
+        symbol [ Gfx %tmp.151 123 39 42 ];
+        %tmp.151 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.152 123 43 54 ];
+        %tmp.152 = getv %tmp.151 :COLOR_GREEN;
+        push %tmp.152;
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_else_false:
+        symbol [ Gfx %tmp.153 123 57 60 ];
+        %tmp.153 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.154 123 61 74 ];
+        %tmp.154 = getv %tmp.153 :COLOR_LT_GRAY;
+        push %tmp.154;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_end:
+        %tmp.155 = phi [%tmp.150 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_begin] [%tmp.152 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_true] [%tmp.154 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_else_false] [%tmp.155 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_123_24_123_61_end];
+        symbol [ Gfx %tmp.156 123 76 79 ];
+        %tmp.156 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.157 123 80 97 ];
+        %tmp.157 = getv %tmp.156 :COLOR_TRANSPARENT;
+        invoke %tmp.147 %tmp.148(%tmp.155, %tmp.157);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 124 12 ]
+        %tmp.158 = lgetv %dc;
+        symbol [ dc %tmp.158 124 12 14 ];
+        symbol [ drawText %tmp.159 124 15 23 ];
+        %tmp.159 = getv function %tmp.158 :drawText;
+        %tmp.160 = lgetv %centerX.3;
+        symbol [ centerX %tmp.160 124 24 31 ];
+        %tmp.161 = lgetv %height.2;
+        symbol [ height %tmp.161 124 33 39 ];
+        %tmp.162 = 10;
+        %tmp.163 = sub %tmp.161 %tmp.162;
+        symbol [ Gfx %tmp.164 124 46 49 ];
+        %tmp.164 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.165 124 50 59 ];
+        %tmp.165 = getv %tmp.164 :FONT_TINY;
+        %tmp.166 = lgetv %statusText.8;
+        symbol [ statusText %tmp.166 124 61 71 ];
+        symbol [ Gfx %tmp.167 124 73 76 ];
+        %tmp.167 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.168 124 77 96 ];
+        %tmp.168 = getv %tmp.167 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.158 %tmp.159(%tmp.160, %tmp.163, %tmp.165, %tmp.166, %tmp.168);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_26_125_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_8_130_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_8_130_8_if_else_false:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_125_15_130_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 127 12 ]
+        %tmp.169 = lgetv %dc;
+        symbol [ dc %tmp.169 127 12 14 ];
+        symbol [ setColor %tmp.170 127 15 23 ];
+        %tmp.170 = getv function %tmp.169 :setColor;
+        symbol [ Gfx %tmp.171 127 24 27 ];
+        %tmp.171 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.172 127 28 41 ];
+        %tmp.172 = getv %tmp.171 :COLOR_LT_GRAY;
+        symbol [ Gfx %tmp.173 127 43 46 ];
+        %tmp.173 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.174 127 47 64 ];
+        %tmp.174 = getv %tmp.173 :COLOR_TRANSPARENT;
+        invoke %tmp.169 %tmp.170(%tmp.172, %tmp.174);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 128 12 ]
+        %tmp.175 = lgetv %dc;
+        symbol [ dc %tmp.175 128 12 14 ];
+        symbol [ drawText %tmp.176 128 15 23 ];
+        %tmp.176 = getv function %tmp.175 :drawText;
+        %tmp.177 = lgetv %centerX.3;
+        symbol [ centerX %tmp.177 128 24 31 ];
+        %tmp.178 = lgetv %centerY.4;
+        symbol [ centerY %tmp.178 128 33 40 ];
+        symbol [ Gfx %tmp.179 128 42 45 ];
+        %tmp.179 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.180 128 46 56 ];
+        %tmp.180 = getv %tmp.179 :FONT_SMALL;
+        %tmp.181 = "Progressor\neinschalten";
+        symbol [ Gfx %tmp.182 129 43 46 ];
+        %tmp.182 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.183 129 47 66 ];
+        %tmp.183 = getv %tmp.182 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.175 %tmp.176(%tmp.177, %tmp.178, %tmp.180, %tmp.181, %tmp.183);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_125_15_130_8_stop:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_103_8_130_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_86_26_131_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 134; @symbol_functiondef = [onDeviceConnected,134,13,30]; @symbol_param<0> = [device,134,31,37]; ]
+    function onDeviceConnected(device) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_134_39_165_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 135 8 ]
+        %tmp.1 = lgetv %device;
+        symbol [ device %tmp.1 135 18 24 ];
+        symbol [ mDevice ? 135 8 15 ];
+        putv self :mDevice %tmp.1;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 136 8 ]
+        %tmp.2 = true;
+        symbol [ mIsConnected ? 136 8 20 ];
+        putv self :mIsConnected %tmp.2;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 137 8 ]
+        %tmp.3 = "Verbunden";
+        symbol [ mConnectionStatus ? 137 8 25 ];
+        putv self :mConnectionStatus %tmp.3;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 140 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_134_39_165_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_134_39_165_4_stop" ]
+        %serviceUuid.1 = local;
+        symbol [ serviceUuid %serviceUuid.1 140 12 23 ];
+        symbol [ Ble %tmp.4 140 26 29 ];
+        %tmp.4 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ stringToUuid %tmp.5 140 30 42 ];
+        %tmp.5 = getv function %tmp.4 :stringToUuid;
+        symbol [ PROGRESSOR_SERVICE_UUID %tmp.7 140 43 66 ];
+        %tmp.7 = getv ? :PROGRESSOR_SERVICE_UUID;
+        %tmp.8 = invoke %tmp.4 %tmp.5(%tmp.7);
+        lputv %serviceUuid.1 %tmp.8;
+        symbol [ serviceUuid %serviceUuid.1 140 12 23 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 141 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_134_39_165_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_134_39_165_4_stop" ]
+        %dataCharUuid.2 = local;
+        symbol [ dataCharUuid %dataCharUuid.2 141 12 24 ];
+        symbol [ Ble %tmp.9 141 27 30 ];
+        %tmp.9 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ stringToUuid %tmp.10 141 31 43 ];
+        %tmp.10 = getv function %tmp.9 :stringToUuid;
+        symbol [ DATA_POINT_CHAR_UUID %tmp.12 141 44 64 ];
+        %tmp.12 = getv ? :DATA_POINT_CHAR_UUID;
+        %tmp.13 = invoke %tmp.9 %tmp.10(%tmp.12);
+        lputv %dataCharUuid.2 %tmp.13;
+        symbol [ dataCharUuid %dataCharUuid.2 141 12 24 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 142 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_134_39_165_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_134_39_165_4_stop" ]
+        %ctrlCharUuid.3 = local;
+        symbol [ ctrlCharUuid %ctrlCharUuid.3 142 12 24 ];
+        symbol [ Ble %tmp.14 142 27 30 ];
+        %tmp.14 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ stringToUuid %tmp.15 142 31 43 ];
+        %tmp.15 = getv function %tmp.14 :stringToUuid;
+        symbol [ CTRL_POINT_CHAR_UUID %tmp.17 142 44 64 ];
+        %tmp.17 = getv ? :CTRL_POINT_CHAR_UUID;
+        %tmp.18 = invoke %tmp.14 %tmp.15(%tmp.17);
+        lputv %ctrlCharUuid.3 %tmp.18;
+        symbol [ ctrlCharUuid %ctrlCharUuid.3 142 12 24 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 144 8 ]
+        try @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_beginTry @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_endTry @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_catch @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_finally;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_beginTry:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_12_159_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 145 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_12_159_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_12_159_8_stop" ]
+        %profile.4 = local;
+        symbol [ profile %profile.4 145 16 23 ];
+        %tmp.19 = newd 2;
+        %tmp.21 = const :uuid;
+        symbol [ uuid %tmp.21 146 17 21 const ];
+        %tmp.22 = lgetv %serviceUuid.1;
+        symbol [ serviceUuid %tmp.22 146 25 36 ];
+        %tmp.23 = dup %tmp.19;
+        %tmp.24 = aputv %tmp.23 %tmp.21 %tmp.22;
+        %tmp.26 = const :characteristics;
+        symbol [ characteristics %tmp.26 147 17 32 const ];
+        %tmp.27 = newa 2;
+        %tmp.28 = newd 2;
+        %tmp.30 = const :uuid;
+        symbol [ uuid %tmp.30 149 25 29 const ];
+        %tmp.31 = lgetv %dataCharUuid.2;
+        symbol [ dataCharUuid %tmp.31 149 33 45 ];
+        %tmp.32 = dup %tmp.28;
+        %tmp.33 = aputv %tmp.32 %tmp.30 %tmp.31;
+        %tmp.35 = const :descriptors;
+        symbol [ descriptors %tmp.35 150 25 36 const ];
+        %tmp.36 = newa 1;
+        symbol [ Ble %tmp.37 150 41 44 ];
+        %tmp.37 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ cccdUuid %tmp.38 150 45 53 ];
+        %tmp.38 = getv function %tmp.37 :cccdUuid;
+        %tmp.39 = invoke %tmp.37 %tmp.38();
+        %tmp.40 = dup %tmp.36;
+        %tmp.41 = aputv %tmp.40 0 %tmp.39;
+        %tmp.42 = dup %tmp.33;
+        %tmp.43 = aputv %tmp.42 %tmp.35 %tmp.41;
+        %tmp.44 = dup %tmp.27;
+        %tmp.45 = aputv %tmp.44 0 %tmp.43;
+        %tmp.46 = newd 1;
+        %tmp.48 = const :uuid;
+        symbol [ uuid %tmp.48 153 25 29 const ];
+        %tmp.49 = lgetv %ctrlCharUuid.3;
+        symbol [ ctrlCharUuid %tmp.49 153 33 45 ];
+        %tmp.50 = dup %tmp.46;
+        %tmp.51 = aputv %tmp.50 %tmp.48 %tmp.49;
+        %tmp.52 = dup %tmp.45;
+        %tmp.53 = aputv %tmp.52 1 %tmp.51;
+        %tmp.54 = dup %tmp.24;
+        %tmp.55 = aputv %tmp.54 %tmp.26 %tmp.53;
+        lputv %profile.4 %tmp.55;
+        symbol [ profile %profile.4 145 16 23 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 158 12 ]
+        symbol [ Ble %tmp.56 158 12 15 ];
+        %tmp.56 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ registerProfile %tmp.57 158 16 31 ];
+        %tmp.57 = getv function %tmp.56 :registerProfile;
+        %tmp.58 = lgetv %profile.4;
+        symbol [ profile %tmp.58 158 32 39 ];
+        invoke %tmp.56 %tmp.57(%tmp.58);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_12_159_8_stop:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_endTry:
+        jsr @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_finally;
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_catch:
+        %tmp.59 = exception;
+        push %tmp.59;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 159 10 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_catch" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_159_10_162_8_end" ]
+        %e.5 = local;
+        symbol [ e %e.5 159 17 18 ];
+        %tmp.60 = dup %tmp.59;
+        lputv %e.5 %tmp.60;
+        symbol [ e %e.5 159 17 18 ];
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_159_20_162_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 160 12 ]
+        symbol [ Sys %tmp.61 160 12 15 ];
+        %tmp.61 = getm $.Toybox.System;
+        symbol [ println %tmp.62 160 16 23 ];
+        %tmp.62 = getv function %tmp.61 :println;
+        %tmp.63 = "Fehler beim Registrieren: ";
+        %tmp.64 = lgetv %e.5;
+        symbol [ e %tmp.64 160 55 56 ];
+        symbol [ getErrorMessage %tmp.65 160 57 72 ];
+        %tmp.65 = getv function %tmp.64 :getErrorMessage;
+        %tmp.66 = invoke %tmp.64 %tmp.65();
+        %tmp.67 = add %tmp.63 %tmp.66;
+        invoke %tmp.61 %tmp.62(%tmp.67);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 161 12 ]
+        %tmp.68 = "Fehler";
+        symbol [ mConnectionStatus ? 161 12 29 ];
+        putv self :mConnectionStatus %tmp.68;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_159_20_162_8_stop:
+        jsr @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_finally;
+        pop;
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_159_10_162_8_end:
+        try @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_catch @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_159_10_162_8_end @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_159_10_162_8_end @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_finally;
+        jsr @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_finally;
+        throw %tmp.59;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_finally:
+        jsrret;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_144_8_162_8_end:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 164 8 ]
+        symbol [ Ui %tmp.69 164 8 10 ];
+        %tmp.69 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.70 164 11 24 ];
+        %tmp.70 = getv function %tmp.69 :requestUpdate;
+        invoke %tmp.69 %tmp.70();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_134_39_165_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 167; @symbol_functiondef = [onProfileRegistered,167,13,32]; @symbol_param<0> = [profile,167,33,40]; ]
+    function onProfileRegistered(profile) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_167_42_195_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 169 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_167_42_195_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_167_42_195_4_stop" ]
+        %service.1 = local;
+        symbol [ service %service.1 169 12 19 ];
+        %tmp.1 = lgetv %profile;
+        symbol [ profile %tmp.1 169 22 29 ];
+        symbol [ getService %tmp.2 169 30 40 ];
+        %tmp.2 = getv function %tmp.1 :getService;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %service.1 %tmp.3;
+        symbol [ service %service.1 169 12 19 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 170 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_167_42_195_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_167_42_195_4_stop" ]
+        %characteristics.2 = local;
+        symbol [ characteristics %characteristics.2 170 12 27 ];
+        %tmp.4 = lgetv %service.1;
+        symbol [ service %tmp.4 170 30 37 ];
+        symbol [ getCharacteristics %tmp.5 170 38 56 ];
+        %tmp.5 = getv function %tmp.4 :getCharacteristics;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        lputv %characteristics.2 %tmp.6;
+        symbol [ characteristics %characteristics.2 170 12 27 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 172 8 ]
+        for @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_test @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_incr @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_init:
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_begin" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_end" ]
+        %i.3 = local;
+        symbol [ i %i.3 172 17 18 ];
+        %tmp.7 = 0;
+        lputv %i.3 %tmp.7;
+        symbol [ i %i.3 172 17 18 ];
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_test:
+        %tmp.8 = lgetv %i.3;
+        symbol [ i %tmp.8 172 24 25 ];
+        %tmp.9 = lgetv %characteristics.2;
+        symbol [ characteristics %tmp.9 172 28 43 ];
+        symbol [ size %tmp.10 172 44 48 ];
+        %tmp.10 = getv function %tmp.9 :size;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        %tmp.12 = lt %tmp.8 %tmp.11;
+        bf %tmp.12 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_begin:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_57_186_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 173 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_57_186_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_57_186_8_stop" ]
+        %char.4 = local;
+        symbol [ char %char.4 173 16 20 ];
+        %tmp.13 = lgetv %characteristics.2;
+        symbol [ characteristics %tmp.13 173 23 38 ];
+        %tmp.14 = lgetv %i.3;
+        symbol [ i %tmp.14 173 39 40 ];
+        %tmp.15 = agetv %tmp.13 %tmp.14;
+        lputv %char.4 %tmp.15;
+        symbol [ char %char.4 173 16 20 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 174 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_57_186_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_57_186_8_stop" ]
+        %uuid.5 = local;
+        symbol [ uuid %uuid.5 174 16 20 ];
+        %tmp.16 = lgetv %char.4;
+        symbol [ char %tmp.16 174 23 27 ];
+        symbol [ getUuid %tmp.17 174 28 35 ];
+        %tmp.17 = getv function %tmp.16 :getUuid;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        symbol [ toString %tmp.19 174 38 46 ];
+        %tmp.19 = getv function %tmp.18 :toString;
+        %tmp.20 = invoke %tmp.18 %tmp.19();
+        symbol [ toLower %tmp.21 174 49 56 ];
+        %tmp.21 = getv function %tmp.20 :toLower;
+        %tmp.22 = invoke %tmp.20 %tmp.21();
+        lputv %uuid.5 %tmp.22;
+        symbol [ uuid %uuid.5 174 16 20 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 176 12 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_12_185_12_if_stmt:
+        %tmp.23 = lgetv %uuid.5;
+        symbol [ uuid %tmp.23 176 16 20 ];
+        symbol [ equals %tmp.24 176 21 27 ];
+        %tmp.24 = getv function %tmp.23 :equals;
+        symbol [ DATA_POINT_CHAR_UUID %tmp.26 176 28 48 ];
+        %tmp.26 = getv ? :DATA_POINT_CHAR_UUID;
+        symbol [ toLower %tmp.27 176 49 56 ];
+        %tmp.27 = getv function %tmp.26 :toLower;
+        %tmp.28 = invoke %tmp.26 %tmp.27();
+        %tmp.29 = invoke %tmp.23 %tmp.24(%tmp.28);
+        bf %tmp.29 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_12_185_12_if_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_12_185_12_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_61_183_12_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 177 16 ]
+        %tmp.30 = lgetv %char.4;
+        symbol [ char %tmp.30 177 38 42 ];
+        symbol [ mDataCharacteristic ? 177 16 35 ];
+        putv self :mDataCharacteristic %tmp.30;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 179 16 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_61_183_12_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_61_183_12_stop" ]
+        %cccd.6 = local;
+        symbol [ cccd %cccd.6 179 20 24 ];
+        %tmp.31 = lgetv %char.4;
+        symbol [ char %tmp.31 179 27 31 ];
+        symbol [ getDescriptor %tmp.32 179 32 45 ];
+        %tmp.32 = getv function %tmp.31 :getDescriptor;
+        symbol [ Ble %tmp.33 179 46 49 ];
+        %tmp.33 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ cccdUuid %tmp.34 179 50 58 ];
+        %tmp.34 = getv function %tmp.33 :cccdUuid;
+        %tmp.35 = invoke %tmp.33 %tmp.34();
+        %tmp.36 = invoke %tmp.31 %tmp.32(%tmp.35);
+        lputv %cccd.6 %tmp.36;
+        symbol [ cccd %cccd.6 179 20 24 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 180 16 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_180_16_182_16_if_stmt:
+        %tmp.37 = lgetv %cccd.6;
+        symbol [ cccd %tmp.37 180 20 24 ];
+        %tmp.38 = null;
+        %tmp.39 = ne %tmp.37 %tmp.38;
+        bf %tmp.39 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_180_16_182_16_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_180_16_182_16_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_180_34_182_16_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 181 20 ]
+        %tmp.40 = lgetv %cccd.6;
+        symbol [ cccd %tmp.40 181 20 24 ];
+        %tmp.41 = as %tmp.40 { (!Null) };
+        symbol [ requestWrite %tmp.42 181 25 37 ];
+        %tmp.42 = getv function %tmp.41 :requestWrite;
+        %tmp.43 = newba 2;
+        %tmp.44 = 0x01;
+        %tmp.45 = dup %tmp.43;
+        %tmp.46 = aputv %tmp.45 0 %tmp.44;
+        %tmp.47 = 0x00;
+        %tmp.48 = dup %tmp.46;
+        %tmp.49 = aputv %tmp.48 1 %tmp.47;
+        invoke %tmp.41 %tmp.42(%tmp.49);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_180_34_182_16_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_180_16_182_16_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_180_16_182_16_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_61_183_12_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_12_185_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_12_185_12_if_false:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 183 19 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_183_19_185_12_if_stmt:
+        %tmp.50 = lgetv %uuid.5;
+        symbol [ uuid %tmp.50 183 23 27 ];
+        symbol [ equals %tmp.51 183 28 34 ];
+        %tmp.51 = getv function %tmp.50 :equals;
+        symbol [ CTRL_POINT_CHAR_UUID %tmp.53 183 35 55 ];
+        %tmp.53 = getv ? :CTRL_POINT_CHAR_UUID;
+        symbol [ toLower %tmp.54 183 56 63 ];
+        %tmp.54 = getv function %tmp.53 :toLower;
+        %tmp.55 = invoke %tmp.53 %tmp.54();
+        %tmp.56 = invoke %tmp.50 %tmp.51(%tmp.55);
+        bf %tmp.56 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_183_19_185_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_183_19_185_12_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_183_68_185_12_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 184 16 ]
+        %tmp.57 = lgetv %char.4;
+        symbol [ char %tmp.57 184 38 42 ];
+        symbol [ mCtrlCharacteristic ? 184 16 35 ];
+        putv self :mCtrlCharacteristic %tmp.57;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_183_68_185_12_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_183_19_185_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_183_19_185_12_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_176_12_185_12_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_57_186_8_stop:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_incr:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 172 ]
+        %tmp.60 = lgetv %i.3;
+        symbol [ i %tmp.60 172 52 53 ];
+        %tmp.61 = add %tmp.60 1;
+        lputv %i.3 %tmp.61;
+        symbol [ i %i.3 172 52 53 ];
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_test;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_172_8_186_8_for_end:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 189 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_189_8_192_8_if_stmt:
+        symbol [ mCtrlCharacteristic %tmp.63 189 12 31 ];
+        %tmp.63 = getv ? :mCtrlCharacteristic;
+        %tmp.64 = null;
+        %tmp.65 = ne %tmp.63 %tmp.64;
+        bf %tmp.65 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_189_8_192_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_189_8_192_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_189_41_192_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 190 12 ]
+        %tmp.66 = self;
+        symbol [ sendCommand %tmp.67 190 12 23 ];
+        %tmp.67 = getv function %tmp.66 :sendCommand;
+        symbol [ CMD_GET_BATTERY_VOLTAGE %tmp.69 190 24 47 ];
+        %tmp.69 = getv ? :CMD_GET_BATTERY_VOLTAGE;
+        invoke %tmp.66 %tmp.67(%tmp.69);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 191 12 ]
+        %tmp.70 = self;
+        symbol [ sendCommand %tmp.71 191 12 23 ];
+        %tmp.71 = getv function %tmp.70 :sendCommand;
+        symbol [ CMD_TARE_SCALE %tmp.73 191 24 38 ];
+        %tmp.73 = getv ? :CMD_TARE_SCALE;
+        invoke %tmp.70 %tmp.71(%tmp.73);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_189_41_192_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_189_8_192_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_189_8_192_8_if_end:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 194 8 ]
+        symbol [ Ui %tmp.74 194 8 10 ];
+        %tmp.74 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.75 194 11 24 ];
+        %tmp.75 = getv function %tmp.74 :requestUpdate;
+        invoke %tmp.74 %tmp.75();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_167_42_195_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 197; @symbol_functiondef = [onDataReceived,197,13,27]; @symbol_param<0> = [characteristic,197,28,42]; @symbol_param<1> = [value,197,44,49]; ]
+    function onDataReceived(characteristic, value) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_197_51_221_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 198 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_198_8_200_8_if_stmt:
+        %tmp.1 = lgetv %value;
+        symbol [ value %tmp.1 198 12 17 ];
+        symbol [ size %tmp.2 198 18 22 ];
+        %tmp.2 = getv function %tmp.1 :size;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        %tmp.4 = 3;
+        %tmp.5 = lt %tmp.3 %tmp.4;
+        bf %tmp.5 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_198_8_200_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_198_8_200_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_198_30_200_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 199 12 ]
+        ret ?;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_198_30_200_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_198_8_200_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_198_8_200_8_if_end:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 202 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_197_51_221_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_197_51_221_4_stop" ]
+        %tag.1 = local;
+        symbol [ tag %tag.1 202 12 15 ];
+        %tmp.6 = lgetv %value;
+        symbol [ value %tmp.6 202 18 23 ];
+        %tmp.7 = 0;
+        %tmp.8 = agetv %tmp.6 %tmp.7;
+        lputv %tag.1 %tmp.8;
+        symbol [ tag %tag.1 202 12 15 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 203 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_197_51_221_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_197_51_221_4_stop" ]
+        %length.2 = local;
+        symbol [ length %length.2 203 12 18 ];
+        %tmp.9 = lgetv %value;
+        symbol [ value %tmp.9 203 21 26 ];
+        %tmp.10 = 1;
+        %tmp.11 = agetv %tmp.9 %tmp.10;
+        lputv %length.2 %tmp.11;
+        symbol [ length %length.2 203 12 18 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 205 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_8_220_8_if_stmt:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_12_205_43_begin:
+        %tmp.12 = lgetv %tag.1;
+        symbol [ tag %tmp.12 205 12 15 ];
+        symbol [ RSP_WEIGHT %tmp.14 205 19 29 ];
+        %tmp.14 = getv ? :RSP_WEIGHT;
+        %tmp.15 = eq %tmp.12 %tmp.14;
+        bf %tmp.15 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_8_220_8_if_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_33_205_43_true:
+        %tmp.16 = lgetv %length.2;
+        symbol [ length %tmp.16 205 33 39 ];
+        %tmp.17 = 8;
+        %tmp.18 = gte %tmp.16 %tmp.17;
+        push %tmp.18;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_33_205_43_end:
+        %tmp.19 = phi [%tmp.15 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_12_205_43_begin] [%tmp.18 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_33_205_43_true] [%tmp.19 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_33_205_43_end];
+        bf %tmp.19 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_8_220_8_if_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_8_220_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_46_216_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 207 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_46_216_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_46_216_8_stop" ]
+        %weightBytes.3 = local;
+        symbol [ weightBytes %weightBytes.3 207 16 27 ];
+        %tmp.20 = lgetv %value;
+        symbol [ value %tmp.20 207 30 35 ];
+        symbol [ slice %tmp.21 207 36 41 ];
+        %tmp.21 = getv function %tmp.20 :slice;
+        %tmp.22 = 2;
+        %tmp.23 = 6;
+        %tmp.24 = invoke %tmp.20 %tmp.21(%tmp.22, %tmp.23);
+        lputv %weightBytes.3 %tmp.24;
+        symbol [ weightBytes %weightBytes.3 207 16 27 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 208 12 ]
+        %tmp.25 = self;
+        symbol [ bytesToFloat %tmp.26 208 28 40 ];
+        %tmp.26 = getv function %tmp.25 :bytesToFloat;
+        %tmp.27 = lgetv %weightBytes.3;
+        symbol [ weightBytes %tmp.27 208 41 52 ];
+        %tmp.28 = invoke %tmp.25 %tmp.26(%tmp.27);
+        symbol [ mCurrentForce ? 208 12 25 ];
+        putv self :mCurrentForce %tmp.28;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 211 12 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_211_12_213_12_if_stmt:
+        symbol [ mCurrentForce %tmp.30 211 16 29 ];
+        %tmp.30 = getv ? :mCurrentForce;
+        symbol [ mPeakForce %tmp.32 211 32 42 ];
+        %tmp.32 = getv ? :mPeakForce;
+        %tmp.33 = gt %tmp.30 %tmp.32;
+        bf %tmp.33 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_211_12_213_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_211_12_213_12_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_211_44_213_12_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 212 16 ]
+        symbol [ mCurrentForce %tmp.35 212 29 42 ];
+        %tmp.35 = getv ? :mCurrentForce;
+        symbol [ mPeakForce ? 212 16 26 ];
+        putv self :mPeakForce %tmp.35;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_211_44_213_12_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_211_12_213_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_211_12_213_12_if_end:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 215 12 ]
+        symbol [ Ui %tmp.36 215 12 14 ];
+        %tmp.36 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.37 215 15 28 ];
+        %tmp.37 = getv function %tmp.36 :requestUpdate;
+        invoke %tmp.36 %tmp.37();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_46_216_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_8_220_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_8_220_8_if_false:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 216 15 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_15_220_8_if_stmt:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_19_216_59_begin:
+        %tmp.38 = lgetv %tag.1;
+        symbol [ tag %tmp.38 216 19 22 ];
+        symbol [ RSP_BATTERY_VOLTAGE %tmp.40 216 26 45 ];
+        %tmp.40 = getv ? :RSP_BATTERY_VOLTAGE;
+        %tmp.41 = eq %tmp.38 %tmp.40;
+        bf %tmp.41 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_15_220_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_49_216_59_true:
+        %tmp.42 = lgetv %length.2;
+        symbol [ length %tmp.42 216 49 55 ];
+        %tmp.43 = 4;
+        %tmp.44 = gte %tmp.42 %tmp.43;
+        push %tmp.44;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_49_216_59_end:
+        %tmp.45 = phi [%tmp.41 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_19_216_59_begin] [%tmp.44 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_49_216_59_true] [%tmp.45 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_49_216_59_end];
+        bf %tmp.45 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_15_220_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_15_220_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_62_220_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 217 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_62_220_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_62_220_8_stop" ]
+        %voltageBytes.4 = local;
+        symbol [ voltageBytes %voltageBytes.4 217 16 28 ];
+        %tmp.46 = lgetv %value;
+        symbol [ value %tmp.46 217 31 36 ];
+        symbol [ slice %tmp.47 217 37 42 ];
+        %tmp.47 = getv function %tmp.46 :slice;
+        %tmp.48 = 2;
+        %tmp.49 = 6;
+        %tmp.50 = invoke %tmp.46 %tmp.47(%tmp.48, %tmp.49);
+        lputv %voltageBytes.4 %tmp.50;
+        symbol [ voltageBytes %voltageBytes.4 217 16 28 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 218 12 ]
+        %tmp.51 = self;
+        symbol [ bytesToFloat %tmp.52 218 30 42 ];
+        %tmp.52 = getv function %tmp.51 :bytesToFloat;
+        %tmp.53 = lgetv %voltageBytes.4;
+        symbol [ voltageBytes %tmp.53 218 43 55 ];
+        %tmp.54 = invoke %tmp.51 %tmp.52(%tmp.53);
+        symbol [ mBatteryVoltage ? 218 12 27 ];
+        putv self :mBatteryVoltage %tmp.54;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 219 12 ]
+        symbol [ Ui %tmp.55 219 12 14 ];
+        %tmp.55 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.56 219 15 28 ];
+        %tmp.56 = getv function %tmp.55 :requestUpdate;
+        invoke %tmp.55 %tmp.56();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_62_220_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_15_220_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_216_15_220_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_205_8_220_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_197_51_221_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 223; @symbol_functiondef = [startMeasurement,223,13,29]; ]
+    function startMeasurement() {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_223_32_230_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 224 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_8_229_8_if_stmt:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_12_224_51_begin:
+        symbol [ mIsConnected %tmp.2 224 12 24 ];
+        %tmp.2 = getv ? :mIsConnected;
+        bf %tmp.2 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_8_229_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_28_224_51_true:
+        symbol [ mCtrlCharacteristic %tmp.4 224 28 47 ];
+        %tmp.4 = getv ? :mCtrlCharacteristic;
+        %tmp.5 = null;
+        %tmp.6 = ne %tmp.4 %tmp.5;
+        push %tmp.6;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_28_224_51_end:
+        %tmp.7 = phi [%tmp.2 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_12_224_51_begin] [%tmp.6 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_28_224_51_true] [%tmp.7 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_28_224_51_end];
+        bf %tmp.7 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_8_229_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_8_229_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_57_229_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 225 12 ]
+        %tmp.8 = true;
+        symbol [ mIsMeasuring ? 225 12 24 ];
+        putv self :mIsMeasuring %tmp.8;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 226 12 ]
+        %tmp.9 = 0.0;
+        symbol [ mPeakForce ? 226 12 22 ];
+        putv self :mPeakForce %tmp.9;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 227 12 ]
+        %tmp.10 = self;
+        symbol [ sendCommand %tmp.11 227 12 23 ];
+        %tmp.11 = getv function %tmp.10 :sendCommand;
+        symbol [ CMD_START_WEIGHT_MEAS %tmp.13 227 24 45 ];
+        %tmp.13 = getv ? :CMD_START_WEIGHT_MEAS;
+        invoke %tmp.10 %tmp.11(%tmp.13);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 228 12 ]
+        symbol [ Ui %tmp.14 228 12 14 ];
+        %tmp.14 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.15 228 15 28 ];
+        %tmp.15 = getv function %tmp.14 :requestUpdate;
+        invoke %tmp.14 %tmp.15();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_57_229_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_8_229_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_224_8_229_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_223_32_230_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 232; @symbol_functiondef = [stopMeasurement,232,13,28]; ]
+    function stopMeasurement() {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_232_31_238_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 233 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_8_237_8_if_stmt:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_12_233_51_begin:
+        symbol [ mIsConnected %tmp.2 233 12 24 ];
+        %tmp.2 = getv ? :mIsConnected;
+        bf %tmp.2 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_8_237_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_28_233_51_true:
+        symbol [ mCtrlCharacteristic %tmp.4 233 28 47 ];
+        %tmp.4 = getv ? :mCtrlCharacteristic;
+        %tmp.5 = null;
+        %tmp.6 = ne %tmp.4 %tmp.5;
+        push %tmp.6;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_28_233_51_end:
+        %tmp.7 = phi [%tmp.2 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_12_233_51_begin] [%tmp.6 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_28_233_51_true] [%tmp.7 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_28_233_51_end];
+        bf %tmp.7 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_8_237_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_8_237_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_57_237_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 234 12 ]
+        %tmp.8 = false;
+        symbol [ mIsMeasuring ? 234 12 24 ];
+        putv self :mIsMeasuring %tmp.8;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 235 12 ]
+        %tmp.9 = self;
+        symbol [ sendCommand %tmp.10 235 12 23 ];
+        %tmp.10 = getv function %tmp.9 :sendCommand;
+        symbol [ CMD_STOP_WEIGHT_MEAS %tmp.12 235 24 44 ];
+        %tmp.12 = getv ? :CMD_STOP_WEIGHT_MEAS;
+        invoke %tmp.9 %tmp.10(%tmp.12);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 236 12 ]
+        symbol [ Ui %tmp.13 236 12 14 ];
+        %tmp.13 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.14 236 15 28 ];
+        %tmp.14 = getv function %tmp.13 :requestUpdate;
+        invoke %tmp.13 %tmp.14();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_57_237_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_8_237_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_233_8_237_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_232_31_238_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 240; @symbol_functiondef = [sendCommand,240,13,24]; @symbol_param<0> = [cmd,240,25,28]; ]
+    function sendCommand(cmd) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_240_30_245_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 241 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_8_244_8_if_stmt:
+        symbol [ mCtrlCharacteristic %tmp.2 241 12 31 ];
+        %tmp.2 = getv ? :mCtrlCharacteristic;
+        %tmp.3 = null;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bf %tmp.4 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_8_244_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_8_244_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_41_244_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 242 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_41_244_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_41_244_8_stop" ]
+        %data.1 = local;
+        symbol [ data %data.1 242 16 20 ];
+        %tmp.5 = newba 1;
+        %tmp.6 = lgetv %cmd;
+        symbol [ cmd %tmp.6 242 24 27 ];
+        %tmp.7 = dup %tmp.5;
+        %tmp.8 = aputv %tmp.7 0 %tmp.6;
+        lputv %data.1 %tmp.8;
+        symbol [ data %data.1 242 16 20 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 243 12 ]
+        symbol [ mCtrlCharacteristic %tmp.10 243 12 31 ];
+        %tmp.10 = getv ? :mCtrlCharacteristic;
+        %tmp.11 = as %tmp.10 { (!Null) };
+        symbol [ requestWrite %tmp.12 243 32 44 ];
+        %tmp.12 = getv function %tmp.11 :requestWrite;
+        %tmp.13 = lgetv %data.1;
+        symbol [ data %tmp.13 243 45 49 ];
+        %tmp.14 = newd 1;
+        %tmp.16 = const :writeType;
+        symbol [ writeType %tmp.16 243 53 62 const ];
+        symbol [ Ble %tmp.17 243 66 69 ];
+        %tmp.17 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ WRITE_TYPE_DEFAULT %tmp.18 243 70 88 ];
+        %tmp.18 = getv %tmp.17 :WRITE_TYPE_DEFAULT;
+        %tmp.19 = dup %tmp.14;
+        %tmp.20 = aputv %tmp.19 %tmp.16 %tmp.18;
+        invoke %tmp.11 %tmp.12(%tmp.13, %tmp.20);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_41_244_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_8_244_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_241_8_244_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_240_30_245_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 247; @symbol_functiondef = [bytesToFloat,247,13,25]; @symbol_param<0> = [bytes,247,26,31]; ]
+    function bytesToFloat(bytes) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 250 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_stop" ]
+        %intVal.1 = local;
+        symbol [ intVal %intVal.1 250 12 18 ];
+        %tmp.1 = lgetv %bytes;
+        symbol [ bytes %tmp.1 250 21 26 ];
+        %tmp.2 = 0;
+        %tmp.3 = agetv %tmp.1 %tmp.2;
+        %tmp.4 = lgetv %bytes;
+        symbol [ bytes %tmp.4 250 33 38 ];
+        %tmp.5 = 1;
+        %tmp.6 = agetv %tmp.4 %tmp.5;
+        %tmp.7 = 8;
+        %tmp.8 = shl %tmp.6 %tmp.7;
+        %tmp.9 = bitor %tmp.3 %tmp.8;
+        %tmp.10 = lgetv %bytes;
+        symbol [ bytes %tmp.10 250 51 56 ];
+        %tmp.11 = 2;
+        %tmp.12 = agetv %tmp.10 %tmp.11;
+        %tmp.13 = 16;
+        %tmp.14 = shl %tmp.12 %tmp.13;
+        %tmp.15 = bitor %tmp.9 %tmp.14;
+        %tmp.16 = lgetv %bytes;
+        symbol [ bytes %tmp.16 250 70 75 ];
+        %tmp.17 = 3;
+        %tmp.18 = agetv %tmp.16 %tmp.17;
+        %tmp.19 = 24;
+        %tmp.20 = shl %tmp.18 %tmp.19;
+        %tmp.21 = bitor %tmp.15 %tmp.20;
+        lputv %intVal.1 %tmp.21;
+        symbol [ intVal %intVal.1 250 12 18 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 253 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_stop" ]
+        %sign.2 = local;
+        symbol [ sign %sign.2 253 12 16 ];
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_begin:
+        %tmp.22 = lgetv %intVal.1;
+        symbol [ intVal %tmp.22 253 20 26 ];
+        %tmp.23 = 31;
+        %tmp.24 = shr %tmp.22 %tmp.23;
+        %tmp.25 = 0;
+        %tmp.26 = eq %tmp.24 %tmp.25;
+        bf %tmp.26 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_else_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_true:
+        %tmp.27 = 1;
+        push %tmp.27;
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_else_false:
+        %tmp.28 = -1;
+        push %tmp.28;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_end:
+        %tmp.29 = phi [%tmp.26 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_begin] [%tmp.27 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_true] [%tmp.28 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_else_false] [%tmp.29 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_253_19_253_46_end];
+        lputv %sign.2 %tmp.29;
+        symbol [ sign %sign.2 253 12 16 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 254 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_stop" ]
+        %exponent.3 = local;
+        symbol [ exponent %exponent.3 254 12 20 ];
+        %tmp.30 = lgetv %intVal.1;
+        symbol [ intVal %tmp.30 254 25 31 ];
+        %tmp.31 = 23;
+        %tmp.32 = shr %tmp.30 %tmp.31;
+        %tmp.33 = 0xFF;
+        %tmp.34 = bitand %tmp.32 %tmp.33;
+        %tmp.35 = 127;
+        %tmp.36 = sub %tmp.34 %tmp.35;
+        lputv %exponent.3 %tmp.36;
+        symbol [ exponent %exponent.3 254 12 20 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 255 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_stop" ]
+        %mantissa.4 = local;
+        symbol [ mantissa %mantissa.4 255 12 20 ];
+        %tmp.37 = lgetv %intVal.1;
+        symbol [ intVal %tmp.37 255 24 30 ];
+        %tmp.38 = 0x7FFFFF;
+        %tmp.39 = bitand %tmp.37 %tmp.38;
+        %tmp.40 = 0x800000;
+        %tmp.41 = bitor %tmp.39 %tmp.40;
+        lputv %mantissa.4 %tmp.41;
+        symbol [ mantissa %mantissa.4 255 12 20 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 257 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_stop" ]
+        %result.5 = local;
+        symbol [ result %result.5 257 12 18 ];
+        %tmp.42 = lgetv %sign.2;
+        symbol [ sign %tmp.42 257 21 25 ];
+        %tmp.43 = lgetv %mantissa.4;
+        symbol [ mantissa %tmp.43 257 29 37 ];
+        %tmp.44 = 8388608.0;
+        %tmp.45 = div %tmp.43 %tmp.44;
+        %tmp.46 = mul %tmp.42 %tmp.45;
+        symbol [ Math %tmp.48 257 53 57 ];
+        %tmp.48 = getv ? :Math;
+        symbol [ pow %tmp.49 257 58 61 ];
+        %tmp.49 = getv function %tmp.48 :pow;
+        %tmp.50 = 2;
+        %tmp.51 = lgetv %exponent.3;
+        symbol [ exponent %tmp.51 257 65 73 ];
+        %tmp.52 = invoke %tmp.48 %tmp.49(%tmp.50, %tmp.51);
+        %tmp.53 = mul %tmp.46 %tmp.52;
+        lputv %result.5 %tmp.53;
+        symbol [ result %result.5 257 12 18 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 259 8 ]
+        %tmp.54 = lgetv %result.5;
+        symbol [ result %tmp.54 259 15 21 ];
+        ret %tmp.54;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_247_33_260_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 262; @symbol_functiondef = [onDeviceDisconnected,262,13,33]; ]
+    function onDeviceDisconnected() {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_262_36_270_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 263 8 ]
+        %tmp.1 = false;
+        symbol [ mIsConnected ? 263 8 20 ];
+        putv self :mIsConnected %tmp.1;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 264 8 ]
+        %tmp.2 = false;
+        symbol [ mIsMeasuring ? 264 8 20 ];
+        putv self :mIsMeasuring %tmp.2;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 265 8 ]
+        %tmp.3 = "Getrennt";
+        symbol [ mConnectionStatus ? 265 8 25 ];
+        putv self :mConnectionStatus %tmp.3;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 266 8 ]
+        %tmp.4 = null;
+        symbol [ mDevice ? 266 8 15 ];
+        putv self :mDevice %tmp.4;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 267 8 ]
+        %tmp.5 = null;
+        symbol [ mDataCharacteristic ? 267 8 27 ];
+        putv self :mDataCharacteristic %tmp.5;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 268 8 ]
+        %tmp.6 = null;
+        symbol [ mCtrlCharacteristic ? 268 8 27 ];
+        putv self :mCtrlCharacteristic %tmp.6;
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 269 8 ]
+        symbol [ Ui %tmp.7 269 8 10 ];
+        %tmp.7 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.8 269 11 24 ];
+        %tmp.8 = getv function %tmp.7 :requestUpdate;
+        invoke %tmp.7 %tmp.8();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_262_36_270_4_stop:
+    }
+}
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 274; @symbol_classdef = [TindeqBleDelegate,274,6,23]; @symbol_extends<0> = [Ble,274,32,35]; @symbol_extends<1> = [BleDelegate,274,36,47]; ]
+class TindeqBleDelegate extends Ble.BleDelegate {
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 274; ]
+    <init> {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 274; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 275; @position = 15; @symbol_vardef = [mView,275,15,20]; ]
+    protected
+    var mView;
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 277; @symbol_functiondef = [initialize,277,13,23]; @symbol_param<0> = [view,277,24,28]; ]
+    function initialize(view) as Void {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_277_30_280_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 278 8 ]
+        symbol [ BleDelegate %tmp.2 278 8 19 ];
+        %tmp.2 = getv ? :BleDelegate;
+        symbol [ initialize %tmp.3 278 20 30 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 279 8 ]
+        %tmp.4 = lgetv %view;
+        symbol [ view %tmp.4 279 16 20 ];
+        symbol [ mView ? 279 8 13 ];
+        putv self :mView %tmp.4;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_277_30_280_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 282; @symbol_functiondef = [onScanResults,282,13,26]; @symbol_param<0> = [scanResults,282,27,38]; ]
+    function onScanResults(scanResults) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_282_40_303_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 283 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_282_40_303_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_282_40_303_4_stop" ]
+        %result.1 = local;
+        symbol [ result %result.1 283 12 18 ];
+        %tmp.1 = lgetv %scanResults;
+        symbol [ scanResults %tmp.1 283 21 32 ];
+        symbol [ next %tmp.2 283 33 37 ];
+        %tmp.2 = getv function %tmp.1 :next;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %result.1 %tmp.3;
+        symbol [ result %result.1 283 12 18 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 284 8 ]
+        while @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_8_302_8_while_test @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_8_302_8_while_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_8_302_8_while_test:
+        %tmp.4 = lgetv %result.1;
+        symbol [ result %tmp.4 284 15 21 ];
+        %tmp.5 = null;
+        %tmp.6 = ne %tmp.4 %tmp.5;
+        bf %tmp.6 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_8_302_8_while_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_8_302_8_while_begin:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_31_302_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 285 12 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_12_300_12_if_stmt:
+        %tmp.7 = lgetv %result.1;
+        symbol [ result %tmp.7 285 16 22 ];
+        %tmp.8 = as %tmp.7 { (!Null) };
+        symbol [ Ble %tmp.9 285 34 37 ];
+        %tmp.9 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ ScanResult %tmp.10 285 38 48 ];
+        %tmp.10 = getv %tmp.9 :ScanResult;
+        %tmp.11 = isa %tmp.8 %tmp.10;
+        bf %tmp.11 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_12_300_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_12_300_12_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_50_300_12_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 286 16 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_50_300_12_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_50_300_12_stop" ]
+        %deviceName.2 = local;
+        symbol [ deviceName %deviceName.2 286 20 30 ];
+        %tmp.12 = lgetv %result.1;
+        symbol [ result %tmp.12 286 33 39 ];
+        %tmp.13 = as %tmp.12 { (Ble.ScanResult) && (!Null) };
+        symbol [ getDeviceName %tmp.14 286 40 53 ];
+        %tmp.14 = getv function %tmp.13 :getDeviceName;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        lputv %deviceName.2 %tmp.15;
+        symbol [ deviceName %deviceName.2 286 20 30 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 289 16 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_16_299_16_if_stmt:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_20_289_75_begin:
+        %tmp.16 = lgetv %deviceName.2;
+        symbol [ deviceName %tmp.16 289 20 30 ];
+        %tmp.17 = null;
+        %tmp.18 = ne %tmp.16 %tmp.17;
+        bf %tmp.18 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_16_299_16_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_42_289_75_true:
+        %tmp.19 = lgetv %deviceName.2;
+        symbol [ deviceName %tmp.19 289 42 52 ];
+        %tmp.20 = as %tmp.19 { (!Null) };
+        symbol [ find %tmp.21 289 53 57 ];
+        %tmp.21 = getv function %tmp.20 :find;
+        %tmp.22 = "Progressor";
+        %tmp.23 = invoke %tmp.20 %tmp.21(%tmp.22);
+        %tmp.24 = null;
+        %tmp.25 = ne %tmp.23 %tmp.24;
+        push %tmp.25;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_42_289_75_end:
+        %tmp.26 = phi [%tmp.18 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_20_289_75_begin] [%tmp.25 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_42_289_75_true] [%tmp.26 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_42_289_75_end];
+        bf %tmp.26 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_16_299_16_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_16_299_16_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_81_299_16_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 290 20 ]
+        symbol [ Sys %tmp.27 290 20 23 ];
+        %tmp.27 = getm $.Toybox.System;
+        symbol [ println %tmp.28 290 24 31 ];
+        %tmp.28 = getv function %tmp.27 :println;
+        %tmp.29 = "Progressor gefunden: ";
+        %tmp.30 = lgetv %deviceName.2;
+        symbol [ deviceName %tmp.30 290 58 68 ];
+        %tmp.31 = as %tmp.30 { (!Null) };
+        %tmp.32 = add %tmp.29 %tmp.31;
+        invoke %tmp.27 %tmp.28(%tmp.32);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 293 20 ]
+        symbol [ Ble %tmp.33 293 20 23 ];
+        %tmp.33 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ setScanState %tmp.34 293 24 36 ];
+        %tmp.34 = getv function %tmp.33 :setScanState;
+        symbol [ Ble %tmp.35 293 37 40 ];
+        %tmp.35 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ SCAN_STATE_OFF %tmp.36 293 41 55 ];
+        %tmp.36 = getv %tmp.35 :SCAN_STATE_OFF;
+        invoke %tmp.33 %tmp.34(%tmp.36);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 295 20 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_81_299_16_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_81_299_16_stop" ]
+        %device.3 = local;
+        symbol [ device %device.3 295 24 30 ];
+        %tmp.37 = lgetv %result.1;
+        symbol [ result %tmp.37 295 33 39 ];
+        %tmp.38 = as %tmp.37 { (Ble.ScanResult) && (!Null) };
+        symbol [ getDevice %tmp.39 295 40 49 ];
+        %tmp.39 = getv function %tmp.38 :getDevice;
+        %tmp.40 = invoke %tmp.38 %tmp.39();
+        lputv %device.3 %tmp.40;
+        symbol [ device %device.3 295 24 30 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 296 20 ]
+        symbol [ Ble %tmp.41 296 20 23 ];
+        %tmp.41 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ pairDevice %tmp.42 296 24 34 ];
+        %tmp.42 = getv function %tmp.41 :pairDevice;
+        %tmp.43 = lgetv %device.3;
+        symbol [ device %tmp.43 296 35 41 ];
+        invoke %tmp.41 %tmp.42(%tmp.43);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 298 20 ]
+        ret ?;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_81_299_16_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_16_299_16_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_289_16_299_16_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_50_300_12_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_12_300_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_285_12_300_12_if_end:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 301 12 ]
+        %tmp.44 = lgetv %scanResults;
+        symbol [ scanResults %tmp.44 301 21 32 ];
+        symbol [ next %tmp.45 301 33 37 ];
+        %tmp.45 = getv function %tmp.44 :next;
+        %tmp.46 = invoke %tmp.44 %tmp.45();
+        lputv %result.1 %tmp.46;
+        symbol [ result %result.1 301 12 18 ];
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_31_302_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_8_302_8_while_test;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_284_8_302_8_while_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_282_40_303_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 305; @symbol_functiondef = [onConnectedStateChanged,305,13,36]; @symbol_param<0> = [device,305,37,43]; @symbol_param<1> = [state,305,45,50]; ]
+    function onConnectedStateChanged(device, state) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_305_52_313_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 306 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_306_8_312_8_if_stmt:
+        %tmp.1 = lgetv %state;
+        symbol [ state %tmp.1 306 12 17 ];
+        symbol [ Ble %tmp.2 306 21 24 ];
+        %tmp.2 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ CONNECTION_STATE_CONNECTED %tmp.3 306 25 51 ];
+        %tmp.3 = getv %tmp.2 :CONNECTION_STATE_CONNECTED;
+        %tmp.4 = eq %tmp.1 %tmp.3;
+        bf %tmp.4 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_306_8_312_8_if_else_false;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_306_8_312_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_306_53_309_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 307 12 ]
+        symbol [ Sys %tmp.5 307 12 15 ];
+        %tmp.5 = getm $.Toybox.System;
+        symbol [ println %tmp.6 307 16 23 ];
+        %tmp.6 = getv function %tmp.5 :println;
+        %tmp.7 = "Verbunden mit Progressor";
+        invoke %tmp.5 %tmp.6(%tmp.7);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 308 12 ]
+        symbol [ mView %tmp.9 308 12 17 ];
+        %tmp.9 = getv ? :mView;
+        symbol [ onDeviceConnected %tmp.10 308 18 35 ];
+        %tmp.10 = getv function %tmp.9 :onDeviceConnected;
+        %tmp.11 = lgetv %device;
+        symbol [ device %tmp.11 308 36 42 ];
+        invoke %tmp.9 %tmp.10(%tmp.11);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_306_53_309_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_306_8_312_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_306_8_312_8_if_else_false:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_309_15_312_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 310 12 ]
+        symbol [ Sys %tmp.12 310 12 15 ];
+        %tmp.12 = getm $.Toybox.System;
+        symbol [ println %tmp.13 310 16 23 ];
+        %tmp.13 = getv function %tmp.12 :println;
+        %tmp.14 = "Verbindung getrennt";
+        invoke %tmp.12 %tmp.13(%tmp.14);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 311 12 ]
+        symbol [ mView %tmp.16 311 12 17 ];
+        %tmp.16 = getv ? :mView;
+        symbol [ onDeviceDisconnected %tmp.17 311 18 38 ];
+        %tmp.17 = getv function %tmp.16 :onDeviceDisconnected;
+        invoke %tmp.16 %tmp.17();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_309_15_312_8_stop:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_306_8_312_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_305_52_313_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 315; @symbol_functiondef = [onProfileRegister,315,13,30]; @symbol_param<0> = [uuid,315,31,35]; @symbol_param<1> = [status,315,37,43]; ]
+    function onProfileRegister(uuid, status) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_315_45_327_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 316 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_8_326_8_if_stmt:
+        %tmp.1 = lgetv %status;
+        symbol [ status %tmp.1 316 12 18 ];
+        symbol [ Ble %tmp.2 316 22 25 ];
+        %tmp.2 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ STATUS_SUCCESS %tmp.3 316 26 40 ];
+        %tmp.3 = getv %tmp.2 :STATUS_SUCCESS;
+        %tmp.4 = eq %tmp.1 %tmp.3;
+        bf %tmp.4 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_8_326_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_8_326_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_42_326_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 317 12 ]
+        symbol [ Sys %tmp.5 317 12 15 ];
+        %tmp.5 = getm $.Toybox.System;
+        symbol [ println %tmp.6 317 16 23 ];
+        %tmp.6 = getv function %tmp.5 :println;
+        %tmp.7 = "Profil registriert";
+        invoke %tmp.5 %tmp.6(%tmp.7);
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 318 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_42_326_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_42_326_8_stop" ]
+        %devices.1 = local;
+        symbol [ devices %devices.1 318 16 23 ];
+        symbol [ Ble %tmp.8 318 26 29 ];
+        %tmp.8 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ getPairedDevices %tmp.9 318 30 46 ];
+        %tmp.9 = getv function %tmp.8 :getPairedDevices;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        lputv %devices.1 %tmp.10;
+        symbol [ devices %devices.1 318 16 23 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 319 12 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_42_326_8_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_42_326_8_stop" ]
+        %device.2 = local;
+        symbol [ device %device.2 319 16 22 ];
+        %tmp.11 = lgetv %devices.1;
+        symbol [ devices %tmp.11 319 25 32 ];
+        symbol [ next %tmp.12 319 33 37 ];
+        %tmp.12 = getv function %tmp.11 :next;
+        %tmp.13 = invoke %tmp.11 %tmp.12();
+        lputv %device.2 %tmp.13;
+        symbol [ device %device.2 319 16 22 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 320 12 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_12_325_12_if_stmt:
+        %tmp.14 = lgetv %device.2;
+        symbol [ device %tmp.14 320 16 22 ];
+        %tmp.15 = null;
+        %tmp.16 = ne %tmp.14 %tmp.15;
+        bf %tmp.16 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_12_325_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_12_325_12_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_32_325_12_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 321 16 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_32_325_12_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_32_325_12_stop" ]
+        %profile.3 = local;
+        symbol [ profile %profile.3 321 20 27 ];
+        symbol [ Ble %tmp.17 321 30 33 ];
+        %tmp.17 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ getProfile %tmp.18 321 34 44 ];
+        %tmp.18 = getv function %tmp.17 :getProfile;
+        %tmp.19 = lgetv %device.2;
+        symbol [ device %tmp.19 321 45 51 ];
+        %tmp.20 = as %tmp.19 { (!Null) };
+        %tmp.21 = lgetv %uuid;
+        symbol [ uuid %tmp.21 321 53 57 ];
+        %tmp.22 = invoke %tmp.17 %tmp.18(%tmp.20, %tmp.21);
+        lputv %profile.3 %tmp.22;
+        symbol [ profile %profile.3 321 20 27 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 322 16 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_322_16_324_16_if_stmt:
+        %tmp.23 = lgetv %profile.3;
+        symbol [ profile %tmp.23 322 20 27 ];
+        %tmp.24 = null;
+        %tmp.25 = ne %tmp.23 %tmp.24;
+        bf %tmp.25 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_322_16_324_16_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_322_16_324_16_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_322_37_324_16_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 323 20 ]
+        symbol [ mView %tmp.27 323 20 25 ];
+        %tmp.27 = getv ? :mView;
+        symbol [ onProfileRegistered %tmp.28 323 26 45 ];
+        %tmp.28 = getv function %tmp.27 :onProfileRegistered;
+        %tmp.29 = lgetv %profile.3;
+        symbol [ profile %tmp.29 323 46 53 ];
+        %tmp.30 = as %tmp.29 { (!Null) };
+        invoke %tmp.27 %tmp.28(%tmp.30);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_322_37_324_16_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_322_16_324_16_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_322_16_324_16_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_32_325_12_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_12_325_12_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_320_12_325_12_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_42_326_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_8_326_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_316_8_326_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_315_45_327_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 329; @symbol_functiondef = [onCharacteristicChanged,329,13,36]; @symbol_param<0> = [characteristic,329,37,51]; @symbol_param<1> = [value,329,53,58]; ]
+    function onCharacteristicChanged(characteristic, value) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_329_60_331_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 330 8 ]
+        symbol [ mView %tmp.2 330 8 13 ];
+        %tmp.2 = getv ? :mView;
+        symbol [ onDataReceived %tmp.3 330 14 28 ];
+        %tmp.3 = getv function %tmp.2 :onDataReceived;
+        %tmp.4 = lgetv %characteristic;
+        symbol [ characteristic %tmp.4 330 29 43 ];
+        %tmp.5 = lgetv %value;
+        symbol [ value %tmp.5 330 45 50 ];
+        invoke %tmp.2 %tmp.3(%tmp.4, %tmp.5);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_329_60_331_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 333; @symbol_functiondef = [onCharacteristicRead,333,13,33]; @symbol_param<0> = [characteristic,333,34,48]; @symbol_param<1> = [status,333,50,56]; @symbol_param<2> = [value,333,58,63]; ]
+    function onCharacteristicRead(characteristic, status, value) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_333_65_337_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 334 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_334_8_336_8_if_stmt:
+        %tmp.1 = lgetv %status;
+        symbol [ status %tmp.1 334 12 18 ];
+        symbol [ Ble %tmp.2 334 22 25 ];
+        %tmp.2 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ STATUS_SUCCESS %tmp.3 334 26 40 ];
+        %tmp.3 = getv %tmp.2 :STATUS_SUCCESS;
+        %tmp.4 = eq %tmp.1 %tmp.3;
+        bf %tmp.4 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_334_8_336_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_334_8_336_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_334_42_336_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 335 12 ]
+        symbol [ mView %tmp.6 335 12 17 ];
+        %tmp.6 = getv ? :mView;
+        symbol [ onDataReceived %tmp.7 335 18 32 ];
+        %tmp.7 = getv function %tmp.6 :onDataReceived;
+        %tmp.8 = lgetv %characteristic;
+        symbol [ characteristic %tmp.8 335 33 47 ];
+        %tmp.9 = lgetv %value;
+        symbol [ value %tmp.9 335 49 54 ];
+        invoke %tmp.6 %tmp.7(%tmp.8, %tmp.9);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_334_42_336_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_334_8_336_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_334_8_336_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_333_65_337_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 339; @symbol_functiondef = [onScanStateChange,339,13,30]; @symbol_param<0> = [scanState,339,31,40]; @symbol_param<1> = [status,339,42,48]; ]
+    function onScanStateChange(scanState, status) {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_339_50_343_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 340 8 ]
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_340_8_342_8_if_stmt:
+        %tmp.1 = lgetv %scanState;
+        symbol [ scanState %tmp.1 340 12 21 ];
+        symbol [ Ble %tmp.2 340 25 28 ];
+        %tmp.2 = getm $.Toybox.BluetoothLowEnergy;
+        symbol [ SCAN_STATE_SCANNING %tmp.3 340 29 48 ];
+        %tmp.3 = getv %tmp.2 :SCAN_STATE_SCANNING;
+        %tmp.4 = eq %tmp.1 %tmp.3;
+        bf %tmp.4 @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_340_8_342_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_340_8_342_8_if_true:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_340_50_342_8_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc" 341 12 ]
+        symbol [ Sys %tmp.5 341 12 15 ];
+        %tmp.5 = getm $.Toybox.System;
+        symbol [ println %tmp.6 341 16 23 ];
+        %tmp.6 = getv function %tmp.5 :println;
+        %tmp.7 = "Scanne nach Progressor...";
+        invoke %tmp.5 %tmp.6(%tmp.7);
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_340_50_342_8_stop:
+        goto @_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_340_8_342_8_if_end;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_340_8_342_8_if_end:
+_Users_gerolf_Downloads_files_TindeqProgressor_source_copy_TindeqProgressorView_mc_339_50_343_4_stop:
+    }
+}
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source copy/TindeqProgressorView.mc"; @line = 1; ]
+<init> {
+}

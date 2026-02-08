@@ -1,0 +1,70 @@
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Application,1,13,24]; @symbol_usingAlias = [App,1,28,31]; ]
+using Toybox.Application as :App;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; @symbol_usingAlias = [Ui,2,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 4; @symbol_classdef = [TindeqProgressorApp,4,6,25]; @symbol_extends<0> = [App,4,34,37]; @symbol_extends<1> = [AppBase,4,38,45]; ]
+class TindeqProgressorApp extends App.AppBase {
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 6; @symbol_functiondef = [initialize,6,13,23]; ]
+    function initialize() as Void {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_TindeqProgressorApp_mc_6_26_8_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" 7 8 ]
+        symbol [ AppBase %tmp.2 7 8 15 ];
+        %tmp.2 = getv ? :AppBase;
+        symbol [ initialize %tmp.3 7 16 26 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_gerolf_Downloads_files_TindeqProgressor_source_TindeqProgressorApp_mc_6_26_8_4_stop:
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 10; @symbol_functiondef = [onStart,10,13,20]; @symbol_param<0> = [state,10,21,26]; ]
+    function onStart(state) {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 13; @symbol_functiondef = [onStop,13,13,19]; @symbol_param<0> = [state,13,20,25]; ]
+    function onStop(state) {
+    }
+    [ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 16; @symbol_functiondef = [getInitialView,16,13,27]; ]
+    function getInitialView() {
+_Users_gerolf_Downloads_files_TindeqProgressor_source_TindeqProgressorApp_mc_16_30_20_4_start:
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" 17 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_TindeqProgressorApp_mc_16_30_20_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_TindeqProgressorApp_mc_16_30_20_4_stop" ]
+        %view.1 = local;
+        symbol [ view %view.1 17 12 16 ];
+        symbol [ TindeqProgressorView %tmp.4 17 23 43 ];
+        %tmp.4 = getv ? :TindeqProgressorView;
+        %tmp.1 = newc %tmp.4 ();
+        lputv %view.1 %tmp.1;
+        symbol [ view %view.1 17 12 16 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" 18 8 ]
+        [ "_Users_gerolf_Downloads_files_TindeqProgressor_source_TindeqProgressorApp_mc_16_30_20_4_start" "_Users_gerolf_Downloads_files_TindeqProgressor_source_TindeqProgressorApp_mc_16_30_20_4_stop" ]
+        %delegate.2 = local;
+        symbol [ delegate %delegate.2 18 12 20 ];
+        symbol [ TindeqProgressorDelegate %tmp.8 18 27 51 ];
+        %tmp.8 = getv ? :TindeqProgressorDelegate;
+        %tmp.9 = lgetv %view.1;
+        symbol [ view %tmp.9 18 52 56 ];
+        %tmp.5 = newc %tmp.8 (%tmp.9);
+        lputv %delegate.2 %tmp.5;
+        symbol [ delegate %delegate.2 18 12 20 ];
+[ "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc" 19 8 ]
+        %tmp.10 = newa 2;
+        %tmp.11 = lgetv %view.1;
+        symbol [ view %tmp.11 19 16 20 ];
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 0 %tmp.11;
+        %tmp.14 = lgetv %delegate.2;
+        symbol [ delegate %tmp.14 19 22 30 ];
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 1 %tmp.14;
+        ret %tmp.16;
+_Users_gerolf_Downloads_files_TindeqProgressor_source_TindeqProgressorApp_mc_16_30_20_4_stop:
+    }
+}
+[ @file = "/Users/gerolf/Downloads/files/TindeqProgressor/source/TindeqProgressorApp.mc"; @line = 1; ]
+<init> {
+}
